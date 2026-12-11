@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Architectural Journal — Sydney Building Insights | JS Construction Sydney</title>
+  <meta name="description"
+    content="Practical Sydney custom home building guides: NSW CDC vs DA approvals, knockdown rebuilds, multi-generational dual living, 3D interior curation, and fixed-price contracts.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=7.3">
+</head>
+
+<body>
+  <!-- Single-Row Translucent Bronze-Glass Desktop Header -->
+  <header class="desktop-header">
+    <div class="container-main desktop-header-inner">
+      <a href="index.html"><img src="logo-white.png" alt="JS Construction Sydney" class="header-logo-img"></a>
+      <nav class="desktop-nav">
+        <a href="home-design.html">Home Design</a>
+        <a href="display-home.html">Display Homes</a>
+        <a href="house-and-granny-flat.html">House &amp; Granny Flat</a>
+        <a href="home-and-land.html">Home &amp; Land</a>
+        <a href="inclusions.html">Inclusions</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="build-process.html">Build Process</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="blog.html" class="active">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="mobile-header">
+    <a href="index.html"><img src="logo-white.png" alt="JS Construction Sydney" style="height: 36px;"></a>
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="mobile-drawer-overlay" id="mobile-drawer-overlay"></div>
+  <aside class="mobile-drawer" id="mobile-drawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;"><img src="logo.png" alt="JS Construction Sydney" style="height:34px;"><button type="button" id="mobile-drawer-close" style="width:36px;height:36px;border-radius:6px;border:1px solid #ddd;background:#f5f2eb;font-size:20px;cursor:pointer;">&times;</button></div>
+    <div class="mobile-drawer-links"><a href="home-design.html">Home Design</a><a href="display-home.html">Display Homes</a><a href="house-and-granny-flat.html">House &amp; Granny Flat</a><a href="home-and-land.html">Home &amp; Land</a><a href="inclusions.html">Inclusions</a><a href="portfolio.html">Portfolio</a><a href="build-process.html">Build Process</a><a href="contact.html">Contact Us</a><a href="blog.html">Blog</a></div>
+  </aside>
+
+  <main>
+    <!-- 1. Editorial Banner with Live Article Search -->
+    <section class="bl-banner">
+      <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=2000&q=85" alt="Sydney Custom Home Building Guides and Architecture Journal" class="bl-banner-bg">
+      <div class="bl-banner-scrim" aria-hidden="true"></div>
+      <div class="container-main bl-banner-inner">
+        <div>
+          <div class="hg-breadcrumb">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <strong>Journal</strong>
+          </div>
+          <h1 class="ct-title">The Architectural <em>Journal</em></h1>
+          <p class="ct-sub">Clear, practical insights from our North Sydney architects and master builders — covering NSW planning rules, knockdown rebuilds, dual living, and tactile interior craft.</p>
+        </div>
+
+        <div class="bl-search-wrap">
+          <label for="bl-search-input" class="bl-search-label">Search Guides &amp; Topics</label>
+          <div class="bl-search-box">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            <input type="search" id="bl-search-input" placeholder="Try &ldquo;CDC&rdquo;, &ldquo;granny flat&rdquo;, &ldquo;stone&rdquo;, &ldquo;sloping&rdquo;...">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Featured Cover Story + Filterable Editorial Grid -->
+    <section class="bl-main-section">
+      <div class="dh-top-wash" aria-hidden="true"></div>
+      <div class="container-main" style="position: relative; z-index: 2;">
+
+        <!-- Featured Lead Article -->
+        <a href="blog-detail.html?id=cdc-vs-da-2026" class="bl-featured-card" id="bl-featured-card">
+          <div class="bl-featured-img">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&h=900&q=85" alt="CDC vs DA Sydney Home Approvals">
+            <span class="bl-feat-badge">Editor's Pick · Planning &amp; CDC</span>
+          </div>
+          <div class="bl-featured-body">
+            <div class="bl-meta-row">
+              <span>December 2026</span>
+              <span>&middot;</span>
+              <span>6 min read</span>
+            </div>
+            <h2>CDC vs. DA in Sydney: The Homeowner's Blueprint to Faster Approvals</h2>
+            <p>Understanding when your block qualifies for a streamlined 4–6 week Complying Development Certificate — and when a tailored Council Development Application unlocks better architectural freedom on North Shore or sloping lots.</p>
+            <div class="bl-author-row">
+              <div class="bl-author-avatar">JS</div>
+              <div>
+                <strong>JS Construction Planning Desk</strong>
+                <span>North Sydney Studio</span>
+              </div>
+              <span class="btn-makaan" style="margin-left: auto;">Read Full Guide &rarr;</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Category Filter Bar -->
+        <div class="bl-filter-bar">
+          <div class="dh-precinct-tabs" role="tablist" aria-label="Filter journal articles by topic">
+            <button type="button" class="dh-tab active" data-bl-cat="all">All Articles (6)</button>
+            <button type="button" class="dh-tab" data-bl-cat="planning">Planning &amp; CDC</button>
+            <button type="button" class="dh-tab" data-bl-cat="kdr">Knockdown Rebuild</button>
+            <button type="button" class="dh-tab" data-bl-cat="dual">Dual Living</button>
+            <button type="button" class="dh-tab" data-bl-cat="interiors">Interior Craft</button>
+            <button type="button" class="dh-tab" data-bl-cat="finance">Build Finance</button>
+          </div>
+          <span id="bl-count-text" class="bl-count-text">Showing 6 guides</span>
+        </div>
+
+        <!-- Editorial 3-Column Articles Grid -->
+        <div class="bl-articles-grid" id="bl-articles-grid">
+          <!-- Populated dynamically by blog.js -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. Dark-Obsidian Journal Briefing Newsletter Bar -->
+    <section class="bl-subscribe-section">
+      <div class="container-main">
+        <div class="bl-subscribe-box">
+          <div>
+            <span class="dh-kicker" style="color: var(--primary);">Monthly Sydney Briefing</span>
+            <h2>Architectural Insights Delivered Simply</h2>
+            <p>Receive one concise monthly note covering NSW planning updates, new display openings, and Sydney custom build tips.</p>
+          </div>
+          <form class="bl-sub-form" data-makaan-form data-msg="You're subscribed! Watch your inbox for our next monthly Sydney Architectural Journal.">
+            <input type="email" required placeholder="Enter your email address" aria-label="Email address for journal newsletter">
+            <button type="submit" class="btn-makaan">Subscribe &rarr;</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-main">
+      <div class="footer-main-grid">
+        <div><img src="logo-white.png" alt="JS Construction Sydney" class="footer-logo-img"><p style="font-size:14px;color:#9ca3af;line-height:1.7;max-width:340px;">Bespoke architectural homes, knockdown rebuilds, and multi-generational dual living residences crafted across Sydney.</p><p style="font-size:13px;color:#6b7280;margin-top:12px;">ABN: 36 649 889 350</p></div>
+        <div><h3 class="footer-heading">INFORMATION</h3><div class="footer-info-cols"><a href="home-design.html">Home Design</a><a href="display-home.html">Display Homes</a><a href="house-and-granny-flat.html">House &amp; Granny Flat</a><a href="inclusions.html">Inclusions</a><a href="home-and-land.html">Home &amp; Land</a><a href="build-process.html">Build Process</a><a href="portfolio.html">Portfolio</a><a href="blog.html">Blogs</a><a href="contact.html">Contact Us</a></div></div>
+        <div><h3 class="footer-heading">CONTACT US</h3><div class="footer-contact-details"><div><a href="tel:0472699200" style="color:#fff;font-weight:700;font-size:16px;">0472 699 200</a></div><div><a href="mailto:admin@jsconstructionsydney.com">admin@jsconstructionsydney.com</a></div><div><strong>Head Office</strong>G.05, 25-29 Berry Street,<br>North Sydney NSW 2060</div><div><strong>Box Hill Display</strong>44 Noah St HomeWorld,<br>Box Hill NSW 2765</div></div></div>
+      </div>
+      <div class="footer-bottom-bar"><div>&copy; 2026 JS Construction Sydney. All rights reserved. Master Builders Association Member.</div><div class="ainex-colophon"><span>DESIGNED &amp; DEVELOPED BY</span><span class="ainex-badge">AINEX</span></div></div>
+    </div>
+  </footer>
+
+  <script src="blog-data.js?v=6.9"></script>
+  <script src="script.js?v=6.9"></script>
+  <script src="blog.js?v=6.9"></script>
+</body>
+
+</html>

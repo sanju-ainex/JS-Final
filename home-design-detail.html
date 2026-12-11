@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Design Details | JS Construction Sydney</title>
+  <meta name="description"
+    content="Explore full home design details, interactive floor plans, photo gallery, architectural specialities, and 3D interior views by JS Construction Sydney.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=7.3">
+</head>
+
+<body>
+
+  <!-- Exact Makaan 2-Row Centered Desktop Header -->
+  <header class="desktop-header">
+    <div class="container-main desktop-header-inner">
+      <a href="index.html" aria-label="JS Construction Sydney">
+        <img src="logo-white.png" alt="JS Construction Sydney" class="header-logo-img">
+      </a>
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <a href="home-design.html" class="active">Home Design</a>
+        <a href="display-home.html">Display Homes</a>
+        <a href="house-and-granny-flat.html">House &amp; Granny Flat</a>
+        <a href="home-and-land.html">Home &amp; Land</a>
+        <a href="inclusions.html">Inclusions</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="build-process.html">Build Process</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="blog.html">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="mobile-header">
+    <a href="index.html"><img src="logo-white.png" alt="JS Construction Sydney" style="height: 36px;"></a>
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="mobile-drawer-overlay" id="mobile-drawer-overlay"></div>
+  <aside class="mobile-drawer" id="mobile-drawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;"><img src="logo.png" alt="JS Construction Sydney" style="height:34px;"><button type="button" id="mobile-drawer-close" style="width:36px;height:36px;border-radius:6px;border:1px solid #ddd;background:#f5f2eb;font-size:20px;cursor:pointer;">&times;</button></div>
+    <div class="mobile-drawer-links"><a href="home-design.html">Home Design</a><a href="display-home.html">Display Homes</a><a href="house-and-granny-flat.html">House &amp; Granny Flat</a><a href="home-and-land.html">Home &amp; Land</a><a href="inclusions.html">Inclusions</a><a href="portfolio.html">Portfolio</a><a href="build-process.html">Build Process</a><a href="contact.html">Contact Us</a><a href="blog.html">Blog</a></div>
+  </aside>
+
+  <!-- Sticky Detail Section Jump Bar -->
+  <nav class="detail-subnav" aria-label="Design Sections">
+    <div class="container-main detail-subnav-inner">
+      <div class="detail-subnav-links">
+        <a href="#overview" class="active">Overview &amp; Facades</a>
+        <a href="#floor-plans">Floor Plans</a>
+        <a href="#gallery">Photo Gallery</a>
+        <a href="#specialities">Specialities</a>
+        <a href="#views-3d">3D Interior Views</a>
+        <a href="#request-design">Request Tender</a>
+      </div>
+      <a href="#request-design" class="btn-makaan" style="padding: 8px 18px; font-size: 12px;">Enquire About This Home</a>
+    </div>
+  </nav>
+
+  <main id="option6-detail-root">
+    <!-- ======================================================================
+         1. Overview & Interactive Facade Switcher
+         ====================================================================== -->
+    <section class="detail-hero-section" id="overview">
+      <div class="container-main">
+        <nav class="detail-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> <span>/</span>
+          <a href="home-design.html">Home Designs</a> <span>/</span>
+          <span id="d-crumb">The Mosman 42</span>
+        </nav>
+
+        <div class="detail-top-grid">
+          <!-- Left: Facade Stage & Switcher -->
+          <div>
+            <div class="detail-facade-stage">
+              <img id="d-facade-img" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1500&q=85" alt="Home Design Facade">
+              <div class="detail-facade-tag" id="d-facade-label">Architectural Modern Facade</div>
+            </div>
+            <div style="margin-top: 14px; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #7c7569;">
+              Choose a Facade Elevation to Preview:
+            </div>
+            <div class="detail-facade-thumbs" id="d-facade-thumbs">
+              <!-- Populated by detail.js -->
+            </div>
+          </div>
+
+          <!-- Right: Key Details & 6 Architectural Specs -->
+          <aside class="detail-info-card">
+            <span id="d-cat-badge" style="font-size: 11px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: var(--primary-deep);">Double Storey · Flagship Display</span>
+            <h1 id="d-name" style="font-size: clamp(2rem, 3vw, 2.75rem); font-weight: 800; line-height: 1.12; margin: 8px 0 10px; color: #141414;">The Mosman 42</h1>
+            <p id="d-overview" style="font-size: 14.5px; color: #4b5563; line-height: 1.7;"></p>
+
+            <div class="detail-price-strip">
+              <div>
+                <small>Estimated Fixed-Price Guide</small>
+                <div style="font-size: 12px; color: var(--primary-deep); font-weight: 600;">Turnkey Sydney Tender</div>
+              </div>
+              <strong id="d-price">$1,180,000</strong>
+            </div>
+
+            <div class="detail-6-specs" id="d-specs-grid">
+              <!-- Populated by detail.js -->
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: 10px;">
+              <a href="#views-3d" class="btn-makaan" style="width: 100%;">Explore Interactive 3D Views &rarr;</a>
+              <a href="#floor-plans" class="btn-makaan btn-makaan-dark" style="width: 100%;">Inspect Floor Plans</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         2. Floor Plans (Interactive Ground/First Level + Mirror Flip + Specs)
+         ====================================================================== -->
+    <section class="floorplans-section" id="floor-plans">
+      <div class="container-main">
+        <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 20px; margin-bottom: 34px;">
+          <div>
+            <p class="planning-eyebrow"><span></span>Architectural Blueprints</p>
+            <h2 class="planning-title" style="margin-bottom: 6px;">Interactive Floor Plans</h2>
+            <p style="font-size: 15px; color: #525252;">Switch between levels, mirror-flip the layout for your block's sun orientation, and inspect key room dimensions.</p>
+          </div>
+          <div style="display: flex; gap: 10px; flex-wrap: wrap;" id="d-floor-tabs">
+            <button type="button" class="suburb-chip active" data-level="ground">Ground Floor</button>
+            <button type="button" class="suburb-chip" data-level="first" id="btn-first-floor">First Floor</button>
+            <button type="button" class="suburb-chip" id="btn-mirror-plan">&#8644; Mirror Flip Plan</button>
+          </div>
+        </div>
+
+        <div class="floorplan-split">
+          <div class="blueprint-stage">
+            <div class="blueprint-toolbar">
+              <div>
+                <strong id="bp-level-title" style="font-size: 18px; color: #141414;">Ground Floor Layout</strong>
+                <div style="font-size: 13px; color: #6b7280;" id="bp-lot-note">Suits 15m x 30m Sydney lots · Plan Revisions Available</div>
+              </div>
+              <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; background: var(--bg-linen); border: 1px solid var(--border-linen); padding: 6px 12px; color: var(--primary-deep);">Scale Indicative · Metric (m)</span>
+            </div>
+
+            <div class="blueprint-canvas" id="blueprint-canvas">
+              <!-- Ground Floor Architectural Schematic -->
+              <svg id="svg-ground-plan" viewBox="0 0 680 420" width="100%" role="img" aria-label="Ground Floor Plan">
+                <rect x="20" y="20" width="640" height="380" fill="#ffffff" stroke="#161616" stroke-width="2.5"/>
+                <rect x="20" y="20" width="265" height="105" fill="#f5f2eb" stroke="#f7ae3f" stroke-width="1.8" stroke-dasharray="6 4"/>
+                <text x="152" y="66" text-anchor="middle" font-size="13" font-weight="700" fill="#9a6b2b">COVERED ALFRESCO</text>
+                <text x="152" y="86" text-anchor="middle" font-size="11" fill="#525252">OUTDOOR DINING PAVILION</text>
+
+                <rect x="285" y="20" width="195" height="148" fill="#faf8f3" stroke="#161616" stroke-width="1.5"/>
+                <text x="382" y="84" text-anchor="middle" font-size="13" font-weight="700" fill="#161616">CHEF'S KITCHEN</text>
+                <text x="382" y="104" text-anchor="middle" font-size="11" fill="#525252">+ BUTLER'S SPICE PANTRY</text>
+
+                <rect x="480" y="20" width="180" height="148" fill="#ffffff" stroke="#161616" stroke-width="1.5"/>
+                <text x="570" y="84" text-anchor="middle" font-size="13" font-weight="700" fill="#161616">GUEST / ELDER SUITE</text>
+                <text x="570" y="104" text-anchor="middle" font-size="11" fill="#525252">+ PRIVATE ENSUITE</text>
+
+                <rect x="20" y="125" width="265" height="145" fill="#ffffff" stroke="#161616" stroke-width="1.5"/>
+                <text x="152" y="192" text-anchor="middle" font-size="13" font-weight="700" fill="#161616">OPEN LIVING &amp; DINING</text>
+                <text x="152" y="212" text-anchor="middle" font-size="11" fill="#525252">ENTERTAINING HUB</text>
+
+                <rect x="20" y="270" width="195" height="130" fill="#faf8f3" stroke="#161616" stroke-width="1.5"/>
+                <text x="117" y="328" text-anchor="middle" font-size="13" font-weight="700" fill="#161616">MEDIA / PRAYER</text>
+                <text x="117" y="348" text-anchor="middle" font-size="11" fill="#525252">QUIET SANCTUARY</text>
+
+                <rect x="215" y="270" width="165" height="130" fill="#f5f2eb" stroke="#161616" stroke-width="1.5"/>
+                <text x="297" y="328" text-anchor="middle" font-size="13" font-weight="700" fill="#9a6b2b">GRAND FOYER</text>
+                <text x="297" y="348" text-anchor="middle" font-size="11" fill="#525252">ENTRY GALLERY</text>
+
+                <rect x="380" y="168" width="280" height="232" fill="#efeae0" stroke="#161616" stroke-width="1.5"/>
+                <text x="520" y="278" text-anchor="middle" font-size="14" font-weight="700" fill="#161616">LOCK-UP GARAGE</text>
+                <text x="520" y="298" text-anchor="middle" font-size="11" fill="#525252">DIRECT MUDROOM ENTRY</text>
+              </svg>
+
+              <!-- First Floor Architectural Schematic -->
+              <svg id="svg-first-plan" viewBox="0 0 680 420" width="100%" style="display: none;" role="img" aria-label="First Floor Plan">
+                <rect x="20" y="20" width="640" height="380" fill="#ffffff" stroke="#161616" stroke-width="2.5"/>
+                <rect x="20" y="20" width="320" height="175" fill="#f5f2eb" stroke="#f7ae3f" stroke-width="2"/>
+                <text x="180" y="96" text-anchor="middle" font-size="14" font-weight="700" fill="#9a6b2b">MASTER SANCTUARY</text>
+                <text x="180" y="118" text-anchor="middle" font-size="11" fill="#525252">DRESSING ROOM · SPA ENSUITE · BALCONY</text>
+
+                <rect x="340" y="20" width="160" height="175" fill="#ffffff" stroke="#161616" stroke-width="1.5"/>
+                <text x="420" y="102" text-anchor="middle" font-size="13" font-weight="700" fill="#161616">BEDROOM 2</text>
+                <text x="420" y="122" text-anchor="middle" font-size="11" fill="#525252">WIR + ENSUITE</text>
+
+                <rect x="500" y="20" width="160" height="175" fill="#ffffff" stroke="#161616" stroke-width="1.5"/>
+                <text x="580" y="102" text-anchor="middle" font-size="13" font-weight="700" fill="#161616">BEDROOM 3</text>
+                <text x="580" y="122" text-anchor="middle" font-size="11" fill="#525252">BUILT-IN ROBE</text>
+
+                <rect x="20" y="195" width="240" height="205" fill="#faf8f3" stroke="#161616" stroke-width="1.5"/>
+                <text x="140" y="292" text-anchor="middle" font-size="13" font-weight="700" fill="#161616">UPPER RUMPUS</text>
+                <text x="140" y="312" text-anchor="middle" font-size="11" fill="#525252">FAMILY LEISURE LOUNGE</text>
+
+                <rect x="260" y="195" width="170" height="205" fill="#efeae0" stroke="#161616" stroke-width="1.5" stroke-dasharray="5 4"/>
+                <text x="345" y="295" text-anchor="middle" font-size="12" font-weight="700" fill="#7c7569">OPEN VOID BELOW</text>
+
+                <rect x="430" y="195" width="230" height="205" fill="#ffffff" stroke="#161616" stroke-width="1.5"/>
+                <text x="545" y="292" text-anchor="middle" font-size="13" font-weight="700" fill="#161616">BEDROOM 4 &amp; BATH</text>
+                <text x="545" y="312" text-anchor="middle" font-size="11" fill="#525252">FREESTANDING TUB + LINEN</text>
+              </svg>
+            </div>
+          </div>
+
+          <div class="rooms-spec-panel">
+            <h3 style="font-size: 19px; font-weight: 700; margin-bottom: 12px;" id="d-rooms-heading">Ground Floor Room Dimensions</h3>
+            <table class="rooms-table">
+              <thead>
+                <tr><th>Room / Zone</th><th>Dimensions</th></tr>
+              </thead>
+              <tbody id="d-rooms-tbody"></tbody>
+            </table>
+
+            <h4 style="font-size: 13px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--primary-deep); margin-bottom: 12px;">
+              Popular Plan Revisions
+            </h4>
+            <ul class="revisions-list" id="d-revisions-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. Architectural Photo Gallery + Fullscreen Lightbox
+         ====================================================================== -->
+    <section class="gallery-section-detail" id="gallery">
+      <div class="container-main">
+        <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 20px; margin-bottom: 34px;">
+          <div>
+            <p class="planning-eyebrow"><span></span>Curated Imagery</p>
+            <h2 class="planning-title" style="margin-bottom: 6px;">Architectural Photo Gallery</h2>
+            <p style="font-size: 15px; color: #525252;">Click any photograph to open the high-resolution fullscreen architectural lightbox.</p>
+          </div>
+          <div class="suburb-chips" id="d-gallery-filters" style="margin-bottom: 0;"></div>
+        </div>
+
+        <div class="detail-gallery-grid" id="d-gallery-grid">
+          <!-- Populated by detail.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. Design Specialities (6 Tailored Architectural Highlights)
+         ====================================================================== -->
+    <section class="specialities-section" id="specialities">
+      <div class="container-main">
+        <p class="planning-eyebrow"><span></span>Signature Craftsmanship</p>
+        <h2 class="planning-title" style="margin-bottom: 10px;">Design Specialities</h2>
+        <p style="font-size: 15px; color: #525252; max-width: 640px; margin-bottom: 38px;">
+          Every JS Construction Sydney home design incorporates thoughtful multi-generational flow, architectural volume, and enduring Australian materials.
+        </p>
+
+        <div class="specialities-6-grid" id="d-specialities-grid">
+          <!-- Populated by detail.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. Interactive 3D Interior Views Studio (Drag-to-Orbit + Hotspots + Lighting)
+         ====================================================================== -->
+    <section class="views3d-section" id="views-3d">
+      <div class="gallery-radial-glow" aria-hidden="true"></div>
+      <div class="container-main" style="position: relative; z-index: 3;">
+        <div style="max-width: 720px; margin-bottom: 30px;">
+          <span class="gallery-eyebrow">Personalised Interior Design In 3D</span>
+          <h2 style="font-size: clamp(2rem, 3.5vw, 3.1rem); font-weight: 700; margin-bottom: 10px;">Interactive 3D Interior Views</h2>
+          <p style="font-size: 15.5px; color: #c4c4c4;">
+            Drag across the 3D scene to look around, click the glowing amber pins to inspect finishes, and switch between Daytime and Warm Evening architectural lighting.
+          </p>
+        </div>
+
+        <div class="views3d-controls-bar">
+          <div class="room3d-tabs" id="d-3d-room-tabs">
+            <!-- Populated by detail.js -->
+          </div>
+          <div class="lighting-toggle-group" role="group" aria-label="Lighting Mode">
+            <button type="button" class="lighting-btn active" data-light-mode="day">Daylight</button>
+            <button type="button" class="lighting-btn" data-light-mode="evening">Evening Glow</button>
+          </div>
+        </div>
+
+        <div class="stage3d-viewport" id="stage3d-viewport">
+          <div class="stage3d-pano-layer" id="stage3d-pano-layer">
+            <img id="stage3d-img" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=85" alt="3D Interior View">
+          </div>
+
+          <div class="stage3d-hud-top">
+            <span class="stage3d-badge" id="stage3d-room-badge">3D View · Grand Living &amp; Void</span>
+            <span class="stage3d-badge" style="color: #ffffff; border-color: rgba(255,255,255,0.28);">&#8596; Drag to Pan 3D Scene</span>
+          </div>
+
+          <div id="stage3d-hotspots"></div>
+
+          <div class="hotspot-popover" id="stage3d-popover">
+            <strong id="hotspot-title">3.0m Acoustic Ceilings</strong>
+            <p id="hotspot-desc">Click any amber marker in the room to inspect architectural materials, joinery, and finishes.</p>
+          </div>
+        </div>
+
+        <div class="materials-3d-strip">
+          <div>
+            <span style="display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--primary); margin-bottom: 6px;">Selected 3D Material Palette</span>
+            <div class="material-chips" id="stage3d-materials"></div>
+          </div>
+          <a href="#request-design" class="btn-makaan">Book Your Personalised 3D Session &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. Request Info Form For This Specific Design
+         ====================================================================== -->
+    <section class="home-request-section" id="request-design">
+      <div class="request-bg-left" aria-hidden="true"></div>
+      <div class="request-bg-right" aria-hidden="true"></div>
+      <div class="container-main request-grid">
+        <div>
+          <span class="curb-tab-pill">Enquire About This Design</span>
+          <form class="makaan-form-grid" data-makaan-form data-msg="Brochure &amp; site suitability request sent! Our JS Construction Sydney team will respond within 24 hours.">
+            <div class="makaan-field-full">
+              <label for="dd-design" class="makaan-label">Selected Home Design</label>
+              <input type="text" id="dd-design" class="home-form-field" readonly value="The Mosman 42">
+            </div>
+            <div>
+              <label for="dd-name" class="makaan-label">Full Name</label>
+              <input type="text" id="dd-name" class="home-form-field" required placeholder="Your full name">
+            </div>
+            <div>
+              <label for="dd-email" class="makaan-label">Email Address</label>
+              <input type="email" id="dd-email" class="home-form-field" required placeholder="you@email.com">
+            </div>
+            <div class="makaan-field-full">
+              <label for="dd-phone" class="makaan-label">Phone &amp; Sydney Suburb</label>
+              <input type="text" id="dd-phone" class="home-form-field" required placeholder="0400 000 000 · e.g. Mosman / Box Hill">
+            </div>
+            <div class="makaan-field-full">
+              <label for="dd-msg" class="makaan-label">Custom Revisions or Block Notes</label>
+              <textarea id="dd-msg" class="home-form-field" placeholder="Let us know your block width, preferred facade, or 3D interior questions..."></textarea>
+            </div>
+            <div class="makaan-field-full">
+              <button type="submit" class="btn-makaan">Request Brochure &amp; Tender &rarr;</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="request-side-points">
+          <div class="request-point">
+            <h3>Free Block Suitability Check</h3>
+            <p>We verify your lot width, slope, and council CDC/DA setbacks against this exact floorplan.</p>
+          </div>
+          <div class="request-point">
+            <h3>Tailored Plan Revisions</h3>
+            <p>Need a larger pantry, extra guest suite, or mirrored entry? Our drafting team customises every room.</p>
+          </div>
+          <div class="request-point">
+            <h3>3D Interior Visualisation</h3>
+            <p>Walk through your finishes, stone benchtops, and lighting in 3D before signing off on site.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         7. Explore Other Home Designs
+         ====================================================================== -->
+    <section style="padding: 72px 0; background: var(--bg-linen);">
+      <div class="container-main">
+        <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 16px; margin-bottom: 32px;">
+          <div>
+            <p class="planning-eyebrow"><span></span>JS Collection</p>
+            <h2 class="planning-title" style="margin-bottom: 0;">Explore More Home Designs</h2>
+          </div>
+          <a href="home-design.html" class="btn-makaan btn-makaan-dark">View All Designs</a>
+        </div>
+        <div class="catalog-cards-grid" id="d-more-designs"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Fullscreen Photo Gallery Lightbox Modal -->
+  <dialog class="gallery-lightbox" id="gallery-lightbox">
+    <div style="display:flex; justify-content:space-between; align-items:center; padding: 14px 20px; border-bottom: 1px solid rgba(255,255,255,0.12);">
+      <div>
+        <small id="lb-cat" style="color: var(--primary); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700;">Gallery</small>
+        <strong id="lb-title" style="display:block; font-size: 16px;">Architectural Photo</strong>
+      </div>
+      <div style="display:flex; gap: 8px;">
+        <button type="button" id="lb-prev" class="room3d-btn" style="padding: 6px 14px;">&larr; Prev</button>
+        <button type="button" id="lb-next" class="room3d-btn" style="padding: 6px 14px;">Next &rarr;</button>
+        <button type="button" id="lb-close" class="room3d-btn" style="padding: 6px 14px;">&times;</button>
+      </div>
+    </div>
+    <div style="background: #000000;">
+      <img id="lb-img" src="" alt="Fullscreen architectural preview" style="width: 100%; max-height: 76vh; object-fit: contain; margin: 0 auto;">
+    </div>
+  </dialog>
+
+  <!-- Master Footer -->
+  <footer class="site-footer">
+    <div class="container-main">
+      <div class="footer-main-grid">
+        <div><img src="logo-white.png" alt="JS Construction Sydney" class="footer-logo-img"><p style="font-size:14px;color:#9ca3af;line-height:1.7;max-width:340px;">Bespoke architectural homes, knockdown rebuilds, and multi-generational dual living residences crafted across Sydney.</p><p style="font-size:13px;color:#6b7280;margin-top:12px;">ABN: 36 649 889 350</p></div>
+        <div><h3 class="footer-heading">INFORMATION</h3><div class="footer-info-cols"><a href="home-design.html">Home Design</a><a href="display-home.html">Display Homes</a><a href="house-and-granny-flat.html">House &amp; Granny Flat</a><a href="inclusions.html">Inclusions</a><a href="home-and-land.html">Home &amp; Land</a><a href="build-process.html">Build Process</a><a href="portfolio.html">Portfolio</a><a href="blog.html">Blogs</a><a href="contact.html">Contact Us</a></div></div>
+        <div><h3 class="footer-heading">CONTACT US</h3><div class="footer-contact-details"><div><a href="tel:0472699200" style="color:#fff;font-weight:700;font-size:16px;">0472 699 200</a></div><div><a href="mailto:admin@jsconstructionsydney.com">admin@jsconstructionsydney.com</a></div><div><strong>Head Office</strong>G.05, 25-29 Berry Street,<br>North Sydney NSW 2060</div><div><strong>Box Hill Display</strong>44 Noah St HomeWorld,<br>Box Hill NSW 2765</div></div></div>
+      </div>
+      <div class="footer-bottom-bar"><div>&copy; 2026 JS Construction Sydney. All rights reserved. Master Builders Association Member.</div><div class="ainex-colophon"><span>DESIGNED &amp; DEVELOPED BY</span><span class="ainex-badge">AINEX</span></div></div>
+    </div>
+  </footer>
+
+  <script src="designs-data.js"></script>
+  <script src="script.js?v=6.4"></script>
+  <script src="detail.js?v=6.4"></script>
+</body>
+
+</html>

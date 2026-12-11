@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Completed Residences Portfolio — Custom Homes Sydney | JS Construction Sydney</title>
+  <meta name="description"
+    content="Explore JS Construction Sydney's portfolio of completed architectural homes, knockdown rebuilds, acreage estates, and dual-living residences across Greater Sydney.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=7.3">
+</head>
+
+<body>
+  <!-- Single-Row Translucent Bronze-Glass Desktop Header -->
+  <header class="desktop-header">
+    <div class="container-main desktop-header-inner">
+      <a href="index.html"><img src="logo-white.png" alt="JS Construction Sydney" class="header-logo-img"></a>
+      <nav class="desktop-nav">
+        <a href="home-design.html">Home Design</a>
+        <a href="display-home.html">Display Homes</a>
+        <a href="house-and-granny-flat.html">House &amp; Granny Flat</a>
+        <a href="home-and-land.html">Home &amp; Land</a>
+        <a href="inclusions.html">Inclusions</a>
+        <a href="portfolio.html" class="active">Portfolio</a>
+        <a href="build-process.html">Build Process</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="blog.html">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="mobile-header">
+    <a href="index.html"><img src="logo-white.png" alt="JS Construction Sydney" style="height: 36px;"></a>
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="mobile-drawer-overlay" id="mobile-drawer-overlay"></div>
+  <aside class="mobile-drawer" id="mobile-drawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;"><img src="logo.png" alt="JS Construction Sydney" style="height:34px;"><button type="button" id="mobile-drawer-close" style="width:36px;height:36px;border-radius:6px;border:1px solid #ddd;background:#f5f2eb;font-size:20px;cursor:pointer;">&times;</button></div>
+    <div class="mobile-drawer-links"><a href="home-design.html">Home Design</a><a href="display-home.html">Display Homes</a><a href="house-and-granny-flat.html">House &amp; Granny Flat</a><a href="home-and-land.html">Home &amp; Land</a><a href="inclusions.html">Inclusions</a><a href="portfolio.html">Portfolio</a><a href="build-process.html">Build Process</a><a href="contact.html">Contact Us</a><a href="blog.html">Blog</a></div>
+  </aside>
+
+  <main>
+    <!-- 1. Full-Bleed Twilight Architectural Hero -->
+    <section class="pf-hero">
+      <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=2000&q=85" alt="Completed Luxury Custom Homes Portfolio Sydney" class="pf-hero-bg">
+      <div class="pf-hero-scrim" aria-hidden="true"></div>
+      <div class="pf-hero-glow" aria-hidden="true"></div>
+
+      <div class="container-main pf-hero-inner">
+        <div>
+          <div class="hg-breadcrumb">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <strong>Portfolio</strong>
+          </div>
+          <p class="hg-eyebrow">Handed Over Across Greater Sydney</p>
+          <h1 class="hg-title">Signature <em>Portfolio</em></h1>
+          <p class="hg-lead">Every residence in our archive is a built testament to architectural precision — from complex North Shore knockdown rebuilds to grand Hills District estates and dual-living homes.</p>
+          <div class="hg-hero-actions">
+            <a href="#project-exhibition" class="btn-makaan">Explore Completed Builds &darr;</a>
+            <a href="#featured-case" class="dh-ghost-btn">Featured Case Study</a>
+            <a href="#commission-brief" class="dh-ghost-btn">Commission Your Build</a>
+          </div>
+        </div>
+
+        <aside class="hg-kpi-panel" aria-label="JS Construction Delivery Record">
+          <div class="hg-kpi-row">
+            <strong>180+ Homes</strong>
+            <span>Custom residences delivered across North Shore, Hills &amp; South West</span>
+          </div>
+          <div class="hg-kpi-row">
+            <strong>Fixed-Price</strong>
+            <span>Transparent HIA contracts with director-led site supervision</span>
+          </div>
+          <div class="hg-kpi-row">
+            <strong>MBA NSW</strong>
+            <span>Master Builders Association member · 6-Year Structural Guarantee</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. Featured Case Study Spotlight (Raglan Street Pavilion, Mosman) -->
+    <section id="featured-case" class="pf-feature-section">
+      <div class="dh-top-wash" aria-hidden="true"></div>
+      <div class="container-main" style="position: relative; z-index: 2;">
+        <div class="pf-feature-header">
+          <div>
+            <p class="dh-kicker">Featured Architectural Case Study</p>
+            <h2 class="dh-heading">Raglan Street Pavilion — Mosman NSW</h2>
+          </div>
+          <span class="pf-edition-pill">Sovereign Edition · Completed in 11 Months</span>
+        </div>
+
+        <div class="pf-feature-shell">
+          <div class="pf-feature-gallery">
+            <div class="pf-feature-stage" id="pf-feat-stage">
+              <img id="pf-feat-img" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&h=900&q=85" alt="Raglan Street Pavilion Mosman Exterior">
+              <div class="pf-stage-bar">
+                <span id="pf-feat-cap">Twilight Architectural Facade &amp; Natural Stone Entry</span>
+                <button type="button" class="pf-expand-btn" data-open-case="mosman-raglan">Open Full Case Study &nearr;</button>
+              </div>
+            </div>
+            <div class="pf-feat-thumbs" id="pf-feat-thumbs">
+              <button type="button" class="pf-feat-thumb active" data-feat-idx="0"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=400&h=260&q=85" alt="Facade"></button>
+              <button type="button" class="pf-feat-thumb" data-feat-idx="1"><img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=400&h=260&q=85" alt="Kitchen"></button>
+              <button type="button" class="pf-feat-thumb" data-feat-idx="2"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=400&h=260&q=85" alt="Living"></button>
+              <button type="button" class="pf-feat-thumb" data-feat-idx="3"><img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=400&h=260&q=85" alt="Alfresco"></button>
+            </div>
+          </div>
+
+          <div class="pf-feature-dossier">
+            <div class="pf-specs-4">
+              <div><strong>5</strong><span>Beds</span></div>
+              <div><strong>4</strong><span>Baths</span></div>
+              <div><strong>2</strong><span>Cars</span></div>
+              <div><strong>46 sq</strong><span>Area</span></div>
+            </div>
+
+            <div class="pf-dossier-block">
+              <small>The Site Challenge</small>
+              <p>A narrow 14.2m Lower North Shore knockdown block with a 1.8m rear fall, strict solar-plane envelopes, and coastal wind exposure.</p>
+            </div>
+
+            <div class="pf-dossier-block">
+              <small>Master Builder Solution</small>
+              <p>Engineered a split-level suspended concrete slab stepping down into a 3.4m double-height living gallery, wrapped in thermally broken double glazing, 60mm Taj Mahal quartzite, and a cantilevered travertine pool terrace.</p>
+            </div>
+
+            <blockquote class="pf-mini-quote">
+              &ldquo;JS Construction managed every detail from Mosman Council DA approval to the final shadowline cornice. The workmanship feels like a boutique hotel.&rdquo;
+              <cite>— David &amp; Claire H., Mosman Homeowners</cite>
+            </blockquote>
+
+            <div class="pf-feature-actions">
+              <button type="button" class="btn-makaan" data-open-case="mosman-raglan">Inspect Full Case Study</button>
+              <button type="button" class="btn-makaan btn-makaan-dark" data-inspire-project="Raglan Street Pavilion (Mosman NSW)">Build Similar Home</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Filterable Completed Projects Exhibition Grid -->
+    <section id="project-exhibition" class="pf-gallery-section">
+      <div class="container-main">
+        <div class="dh-section-head">
+          <div>
+            <p class="dh-kicker">Curated Built Archive</p>
+            <h2 class="dh-heading">Completed Sydney Residences</h2>
+            <p id="pf-count-label" class="pf-count-note">Showing 6 completed projects across Greater Sydney</p>
+          </div>
+          <div class="dh-precinct-tabs" role="tablist" aria-label="Filter portfolio projects by build type">
+            <button type="button" class="dh-tab active" data-pf-cat="all">All Projects (6)</button>
+            <button type="button" class="dh-tab" data-pf-cat="kdr">Knockdown Rebuild</button>
+            <button type="button" class="dh-tab" data-pf-cat="custom">Custom Luxury</button>
+            <button type="button" class="dh-tab" data-pf-cat="dual">House &amp; Granny</button>
+            <button type="button" class="dh-tab" data-pf-cat="acreage">Acreage &amp; Sloping</button>
+          </div>
+        </div>
+
+        <div class="pf-exhibition-grid" id="pf-exhibition-grid">
+          <!-- Populated dynamically by portfolio.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Dark Architectural Detail & Craftsmanship Strip -->
+    <section class="pf-craft-section">
+      <div class="container-main">
+        <div class="dh-map-head">
+          <div>
+            <p class="dh-kicker" style="color: var(--primary);">Signature Finishing Detail</p>
+            <h2 class="dh-heading" style="color: #ffffff;">Craftsmanship Up Close</h2>
+          </div>
+          <p class="dh-map-sub">True luxury reveals itself in mitred stone joints, seamless shadowlines, acoustic serenity, and custom timber joinery executed by our dedicated Sydney master trades.</p>
+        </div>
+
+        <div class="pf-craft-grid">
+          <figure class="pf-craft-tile">
+            <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&h=640&q=85" alt="Book-matched stone island mitre detail" loading="lazy">
+            <figcaption>
+              <small>01 · Stone Craft</small>
+              <strong>60mm Book-Matched Quartzite Mitres</strong>
+            </figcaption>
+          </figure>
+          <figure class="pf-craft-tile">
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=900&h=640&q=85" alt="Spa ensuite porcelain and brushed brass detail" loading="lazy">
+            <figcaption>
+              <small>02 · Wet Areas</small>
+              <strong>Floor-to-Ceiling Porcelain &amp; Brushed Brass</strong>
+            </figcaption>
+          </figure>
+          <figure class="pf-craft-tile">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&h=640&q=85" alt="Architectural timber joinery and ceiling shadowlines" loading="lazy">
+            <figcaption>
+              <small>03 · Spatial Volume</small>
+              <strong>3.0m Ceilings &amp; Shadowline Plastering</strong>
+            </figcaption>
+          </figure>
+          <figure class="pf-craft-tile">
+            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=900&h=640&q=85" alt="Twilight outdoor entertaining and pool lighting" loading="lazy">
+            <figcaption>
+              <small>04 · Indoor-Outdoor</small>
+              <strong>Cantilevered Alfresco &amp; Pool Terraces</strong>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Verified Sydney Homeowner Stories -->
+    <section class="pf-stories-section">
+      <div class="container-main">
+        <div class="inc-center-head">
+          <p class="dh-kicker">Client Endorsements</p>
+          <h2 class="dh-heading">What Sydney Families Say At Handover</h2>
+        </div>
+
+        <div class="pf-stories-grid">
+          <article class="pf-story-card">
+            <div class="pf-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;Zero surprise variations from start to handover. Walking through our Box Hill home in 3D before a single brick was laid gave us complete peace of mind.&rdquo;</p>
+            <div class="pf-story-author">
+              <strong>Rajesh &amp; Priya K.</strong>
+              <span>Noah Street Showcase · Box Hill NSW</span>
+            </div>
+          </article>
+
+          <article class="pf-story-card">
+            <div class="pf-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;Our integrated House &amp; Granny Flat in Leppington looks like one cohesive luxury estate. My parents love their quiet private wing and sunlit courtyard.&rdquo;</p>
+            <div class="pf-story-author">
+              <strong>Michael &amp; Elena S.</strong>
+              <span>Heath Road Dual Estate · Leppington NSW</span>
+            </div>
+          </article>
+
+          <article class="pf-story-card">
+            <div class="pf-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;Other builders walked away from our sloping Dural block. JS Construction turned the slope into our home's best architectural feature — delivered ahead of schedule.&rdquo;</p>
+            <div class="pf-story-author">
+              <strong>Andrew &amp; Sarah T.</strong>
+              <span>Old Northern Acreage Estate · Dural NSW</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Commission Your Custom Residence Form -->
+    <section id="commission-brief" class="pf-cta-section">
+      <div class="container-main">
+        <div class="dh-planner-grid">
+          <div>
+            <p class="dh-kicker">Begin Your Architectural Journey</p>
+            <h2 class="dh-heading">Inspired By One Of Our Completed Builds?</h2>
+            <p style="margin-top: 14px; font-size: 15.5px; line-height: 1.75; color: #4b5563; max-width: 520px;">Every residence in our portfolio can be adapted to your block's frontage, fall, and orientation — or re-imagined entirely from a blank sheet with our North Sydney architects.</p>
+
+            <div class="pf-next-steps">
+              <div>
+                <span>Step 01</span>
+                <strong>Site &amp; Council Review</strong>
+                <p>We verify your lot dimensions, setbacks, solar aspect, and CDC/DA pathway within 24 hours.</p>
+              </div>
+              <div>
+                <span>Step 02</span>
+                <strong>Custom Concept &amp; 3D Walkthrough</strong>
+                <p>Explore your bespoke layout and North Sydney Studio finishes in interactive 3D before signing.</p>
+              </div>
+              <div>
+                <span>Step 03</span>
+                <strong>Fixed-Price Master Build</strong>
+                <p>Weekly site updates directly from your dedicated construction supervisor through to handover.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="dh-booking-card">
+            <span class="dh-kicker" style="color: var(--primary);">Private Design Brief</span>
+            <h2 class="dh-booking-title">Discuss Your Project</h2>
+            <p class="dh-booking-copy">Tell us which completed residence caught your eye and where you are planning to build in Sydney.</p>
+
+            <form data-makaan-form data-msg="Thank you! Our senior design director has received your portfolio brief and will contact you within 24 hours." class="dh-booking-form">
+              <div class="dh-form-field">
+                <label for="pf-inspired-by">Inspired By Completed Residence</label>
+                <select id="pf-inspired-by">
+                  <option value="Custom Bespoke Design">Custom Bespoke Design</option>
+                  <option value="Raglan Street Pavilion (Mosman NSW)">Raglan Street Pavilion (Mosman NSW)</option>
+                  <option value="Noah Street Showcase (Box Hill NSW)">Noah Street Showcase (Box Hill NSW)</option>
+                  <option value="Heath Road Dual Estate (Leppington NSW)">Heath Road Dual Estate (Leppington NSW)</option>
+                  <option value="Ellison Corner Residence (Marsden Park NSW)">Ellison Corner Residence (Marsden Park NSW)</option>
+                  <option value="Mona Vale Coastal Rebuild (Northern Beaches NSW)">Mona Vale Coastal Rebuild (Northern Beaches NSW)</option>
+                  <option value="Old Northern Acreage Estate (Dural NSW)">Old Northern Acreage Estate (Dural NSW)</option>
+                </select>
+              </div>
+
+              <div class="dh-form-row-2">
+                <div class="dh-form-field">
+                  <label for="pf-name">Full Name</label>
+                  <input id="pf-name" type="text" placeholder="Your full name" required>
+                </div>
+                <div class="dh-form-field">
+                  <label for="pf-phone">Phone Number</label>
+                  <input id="pf-phone" type="tel" placeholder="04XX XXX XXX" required>
+                </div>
+              </div>
+
+              <div class="dh-form-row-2">
+                <div class="dh-form-field">
+                  <label for="pf-email">Email Address</label>
+                  <input id="pf-email" type="email" placeholder="you@example.com" required>
+                </div>
+                <div class="dh-form-field">
+                  <label for="pf-suburb">Target Suburb</label>
+                  <input id="pf-suburb" type="text" placeholder="e.g. Mosman, Kellyville, Box Hill" required>
+                </div>
+              </div>
+
+              <div class="dh-form-field">
+                <label for="pf-notes">Project Vision &amp; Timeline (Optional)</label>
+                <textarea id="pf-notes" rows="3" placeholder="Share your lot width, preferred edition (Essential / Atelier / Sovereign), or knockdown rebuild goals..."></textarea>
+              </div>
+
+              <button type="submit" class="btn-makaan" style="width: 100%; margin-top: 6px;">Request Private Consultation &rarr;</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive Architectural Case Study Modal -->
+  <dialog class="pf-case-modal" id="pf-case-modal" aria-labelledby="pf-modal-title">
+    <div class="pf-modal-bar">
+      <div>
+        <small id="pf-modal-suburb" style="color: var(--primary); font-size: 11px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase;">Mosman NSW</small>
+        <h2 id="pf-modal-title" style="color: #ffffff; font-family: 'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 24px; margin-top: 2px;">Project Case Study</h2>
+      </div>
+      <button type="button" id="pf-modal-close" class="dh-lb-close-btn" aria-label="Close case study">&times;</button>
+    </div>
+
+    <div class="pf-modal-body">
+      <div class="pf-modal-gallery">
+        <div class="pf-modal-stage">
+          <button type="button" id="pf-modal-prev" class="dh-lb-nav prev" aria-label="Previous photo">&#8249;</button>
+          <img id="pf-modal-img" src="" alt="Completed project photograph">
+          <button type="button" id="pf-modal-next" class="dh-lb-nav next" aria-label="Next photo">&#8250;</button>
+          <span class="pf-modal-cap" id="pf-modal-cap">Photo 1 / 4</span>
+        </div>
+        <div class="pf-modal-thumbs" id="pf-modal-thumbs"></div>
+      </div>
+
+      <div class="pf-modal-info">
+        <div class="pf-modal-meta" id="pf-modal-meta"></div>
+        <div class="pf-modal-specs" id="pf-modal-specs"></div>
+        <div class="pf-modal-copy">
+          <h4>Architectural Brief &amp; Site Context</h4>
+          <p id="pf-modal-challenge"></p>
+          <h4>Execution &amp; Signature Details</h4>
+          <p id="pf-modal-solution"></p>
+        </div>
+        <div class="pf-modal-actions">
+          <button type="button" id="pf-modal-inspire" class="btn-makaan">Build Something Like This &rarr;</button>
+          <a id="pf-modal-plan-link" href="home-design.html" class="btn-makaan btn-makaan-dark">Explore Similar Floorplan</a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container-main">
+      <div class="footer-main-grid">
+        <div><img src="logo-white.png" alt="JS Construction Sydney" class="footer-logo-img"><p style="font-size:14px;color:#9ca3af;line-height:1.7;max-width:340px;">Bespoke architectural homes, knockdown rebuilds, and multi-generational dual living residences crafted across Sydney.</p><p style="font-size:13px;color:#6b7280;margin-top:12px;">ABN: 36 649 889 350</p></div>
+        <div><h3 class="footer-heading">INFORMATION</h3><div class="footer-info-cols"><a href="home-design.html">Home Design</a><a href="display-home.html">Display Homes</a><a href="house-and-granny-flat.html">House &amp; Granny Flat</a><a href="inclusions.html">Inclusions</a><a href="home-and-land.html">Home &amp; Land</a><a href="build-process.html">Build Process</a><a href="portfolio.html">Portfolio</a><a href="blog.html">Blogs</a><a href="contact.html">Contact Us</a></div></div>
+        <div><h3 class="footer-heading">CONTACT US</h3><div class="footer-contact-details"><div><a href="tel:0472699200" style="color:#fff;font-weight:700;font-size:16px;">0472 699 200</a></div><div><a href="mailto:admin@jsconstructionsydney.com">admin@jsconstructionsydney.com</a></div><div><strong>Head Office</strong>G.05, 25-29 Berry Street,<br>North Sydney NSW 2060</div><div><strong>Box Hill Display</strong>44 Noah St HomeWorld,<br>Box Hill NSW 2765</div></div></div>
+      </div>
+      <div class="footer-bottom-bar"><div>&copy; 2026 JS Construction Sydney. All rights reserved. Master Builders Association Member.</div><div class="ainex-colophon"><span>DESIGNED &amp; DEVELOPED BY</span><span class="ainex-badge">AINEX</span></div></div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=6.5"></script>
+  <script src="portfolio.js?v=6.5"></script>
+</body>
+
+</html>

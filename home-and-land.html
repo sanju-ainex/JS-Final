@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home &amp; Land Packages Sydney — Fixed-Price Turnkey | JS Construction Sydney</title>
+  <meta name="description"
+    content="Explore curated turnkey Home &amp; Land packages across Box Hill, North Kellyville, Leppington, Marsden Park, and Oran Park — combining registered Sydney land with JS Construction custom designs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=7.3">
+</head>
+
+<body>
+  <!-- Single-Row Translucent Bronze-Glass Desktop Header -->
+  <header class="desktop-header">
+    <div class="container-main desktop-header-inner">
+      <a href="index.html"><img src="logo-white.png" alt="JS Construction Sydney" class="header-logo-img"></a>
+      <nav class="desktop-nav">
+        <a href="home-design.html">Home Design</a>
+        <a href="display-home.html">Display Homes</a>
+        <a href="house-and-granny-flat.html">House &amp; Granny Flat</a>
+        <a href="home-and-land.html" class="active">Home &amp; Land</a>
+        <a href="inclusions.html">Inclusions</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="build-process.html">Build Process</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="blog.html">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="mobile-header">
+    <a href="index.html"><img src="logo-white.png" alt="JS Construction Sydney" style="height: 36px;"></a>
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="mobile-drawer-overlay" id="mobile-drawer-overlay"></div>
+  <aside class="mobile-drawer" id="mobile-drawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;"><img src="logo.png" alt="JS Construction Sydney" style="height:34px;"><button type="button" id="mobile-drawer-close" style="width:36px;height:36px;border-radius:6px;border:1px solid #ddd;background:#f5f2eb;font-size:20px;cursor:pointer;">&times;</button></div>
+    <div class="mobile-drawer-links"><a href="home-design.html">Home Design</a><a href="display-home.html">Display Homes</a><a href="house-and-granny-flat.html">House &amp; Granny Flat</a><a href="home-and-land.html">Home &amp; Land</a><a href="inclusions.html">Inclusions</a><a href="portfolio.html">Portfolio</a><a href="build-process.html">Build Process</a><a href="contact.html">Contact Us</a><a href="blog.html">Blog</a></div>
+  </aside>
+
+  <main>
+    <!-- 1. Full-Bleed Architectural Hero + Live Release Ledger -->
+    <section class="hl-hero">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2000&q=85" alt="Turnkey Sydney Home and Land Estate Residences" class="hl-hero-bg">
+      <div class="hl-hero-scrim" aria-hidden="true"></div>
+      <div class="hl-hero-glow" aria-hidden="true"></div>
+
+      <div class="container-main hl-hero-inner">
+        <div>
+          <div class="hg-breadcrumb">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <strong>Home &amp; Land</strong>
+          </div>
+          <p class="hg-eyebrow">Sydney Growth Corridors · Fixed Turnkey Pricing</p>
+          <h1 class="hg-title">Turnkey Sydney <em>Home &amp; Land</em></h1>
+          <p class="hg-lead">Hand-selected registered lots across Sydney's premier estates paired seamlessly with JS Construction architectural designs — fixed site works, stone kitchens, driveways, and landscaping included.</p>
+          <div class="hg-hero-actions">
+            <a href="#packages-catalog" class="btn-makaan">Explore Active Packages &darr;</a>
+            <a href="#land-matcher" class="dh-ghost-btn">Request Off-Market Lots</a>
+          </div>
+        </div>
+
+        <aside class="hg-kpi-panel" aria-label="Home and Land Key Advantages">
+          <div class="hg-kpi-row">
+            <strong>06 Releases</strong>
+            <span>Curated turnkey packages across Hills, North West &amp; South West</span>
+          </div>
+          <div class="hg-kpi-row">
+            <strong>Land-Only Duty</strong>
+            <span>Save thousands — NSW stamp duty applies to the land component only</span>
+          </div>
+          <div class="hg-kpi-row">
+            <strong>100% Turnkey</strong>
+            <span>Fixed site works, ducted AC, driveway, fencing &amp; turf included</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. Interactive Filter Panel & Packages Grid -->
+    <section id="packages-catalog" class="hl-catalog-section">
+      <div class="dh-top-wash" aria-hidden="true"></div>
+      <div class="container-main" style="position: relative; z-index: 2;">
+
+        <!-- Sleek Filter Bar -->
+        <div class="hl-filter-bar">
+          <div class="hl-filter-grid">
+            <div class="fit-field">
+              <label for="hl-region">Sydney Region</label>
+              <select id="hl-region" class="fit-select">
+                <option value="all">All Sydney Regions</option>
+                <option value="hills">Hills District (Box Hill / N. Kellyville)</option>
+                <option value="southwest">South West (Leppington)</option>
+                <option value="northwest">North West (Marsden Park)</option>
+                <option value="macarthur">Macarthur (Oran Park)</option>
+              </select>
+            </div>
+
+            <div class="fit-field">
+              <label for="hl-type">Home Style</label>
+              <select id="hl-type" class="fit-select">
+                <option value="all">All Styles</option>
+                <option value="Double Storey">Double Storey</option>
+                <option value="Single Storey">Single Storey</option>
+                <option value="House & Granny">House &amp; Granny Flat</option>
+                <option value="Corner Design">Corner Design</option>
+              </select>
+            </div>
+
+            <div class="fit-field">
+              <label for="hl-status">Land Registration</label>
+              <select id="hl-status" class="fit-select">
+                <option value="all">All Lots</option>
+                <option value="registered">Registered Now (Ready to Build)</option>
+              </select>
+            </div>
+
+            <div class="fit-field">
+              <label for="hl-sort">Sort Packages</label>
+              <select id="hl-sort" class="fit-select">
+                <option value="featured">Sort: Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="land-desc">Land Size: Largest First</option>
+              </select>
+            </div>
+
+            <div class="hl-reset-wrap">
+              <button type="button" id="hl-reset-btn" class="btn-makaan btn-makaan-dark" style="width: 100%; height: 42px; padding: 0 16px; font-size: 12.5px;">Reset Filters</button>
+            </div>
+          </div>
+
+          <div class="hl-results-meta">
+            <span id="hl-count-label">Showing 6 turnkey Home &amp; Land packages</span>
+            <small>All prices include fixed land + build turnkey specifications</small>
+          </div>
+        </div>
+
+        <!-- Dynamic Packages Grid -->
+        <div class="hl-packages-grid" id="hl-packages-grid">
+          <!-- Populated dynamically by packages.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Why Buy Turnkey With JS Construction (4-Pillar Dark Band) -->
+    <section class="hl-why-section">
+      <div class="container-main">
+        <div class="dh-map-head">
+          <div>
+            <p class="dh-kicker" style="color: var(--primary);">Zero-Surprise Turnkey Certainty</p>
+            <h2 class="dh-heading" style="color: #ffffff;">The JS Home &amp; Land Advantage</h2>
+          </div>
+          <p class="dh-map-sub">Unlike generic broker packages with bare-shell pricing, every JS package is vetted by our own estimators for exact lot slope, orientation, and turnkey move-in readiness.</p>
+        </div>
+
+        <div class="hl-why-grid">
+          <div class="bp-mile-card">
+            <small>01 · Stamp Duty Advantage</small>
+            <h4>Pay Duty On Land Only</h4>
+            <p>With split land-and-build contracts, you only pay NSW stamp duty on the land value — often saving $25,000 to $45,000 compared to buying an established home.</p>
+          </div>
+          <div class="bp-mile-card">
+            <small>02 · Vetted Site Costs</small>
+            <h4>Fixed Earthworks &amp; Slab</h4>
+            <p>We verify contour levels, sewer diagrams, and developer design guidelines upfront so your package price includes real site works — never hidden surprises.</p>
+          </div>
+          <div class="bp-mile-card is-gold-card">
+            <small>03 · Move-In Ready</small>
+            <h4>Driveway, Turf &amp; AC Included</h4>
+            <p>From ducted reverse-cycle air conditioning and stone kitchens to exposed aggregate driveways, letterboxes, and fencing — simply unpack on handover day.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Custom Off-Market Land Matcher Concierge -->
+    <section id="land-matcher" class="hl-matcher-section">
+      <div class="container-main">
+        <div class="dh-planner-grid">
+          <div>
+            <p class="dh-kicker">Off-Market Land Access</p>
+            <h2 class="dh-heading">Looking For A Specific Suburb Or Budget?</h2>
+            <p style="margin-top: 14px; font-size: 15.5px; line-height: 1.75; color: #4b5563; max-width: 520px;">Through our direct relationships with Sydney's leading land developers, we regularly hold pre-release lots in Box Hill, North Kellyville, Leppington, Austral, and Marsden Park before they reach public portals.</p>
+
+            <div class="bp-session-benefits">
+              <div><strong>Direct Developer Allocations</strong><span>Access corner blocks, wide 15m+ frontages, and dual-living approved parcels early.</span></div>
+              <div><strong>Tailored Home Pairing</strong><span>Swap any floorplan or upgrade from Essential to Atelier or Sovereign Edition effortlessly.</span></div>
+              <div><strong>Finance-Friendly Structure</strong><span>Clear land settlement and 6-stage HIA build schedule ready for your mortgage broker.</span></div>
+            </div>
+          </div>
+
+          <div class="dh-booking-card">
+            <span class="dh-kicker" style="color: var(--primary);">Private Land Desk</span>
+            <h2 class="dh-booking-title">Request Off-Market Releases</h2>
+            <p class="dh-booking-copy">Tell us your preferred Sydney corridor and budget — our land specialist will send 3 tailored turnkey matches within 24 hours.</p>
+
+            <form data-makaan-form data-msg="Thank you! Our Sydney land specialist is curating 3 matched Home & Land options for your inbox." class="dh-booking-form">
+              <div class="dh-form-row-2">
+                <div class="dh-form-field">
+                  <label for="hl-m-region">Preferred Corridor</label>
+                  <select id="hl-m-region">
+                    <option>Hills District (Box Hill / Kellyville)</option>
+                    <option>North West (Marsden Park / Riverstone)</option>
+                    <option>South West (Leppington / Austral)</option>
+                    <option>Macarthur (Oran Park / Gregory Hills)</option>
+                  </select>
+                </div>
+                <div class="dh-form-field">
+                  <label for="hl-m-budget">Target Package Budget</label>
+                  <select id="hl-m-budget">
+                    <option>$1.2M – $1.45M</option>
+                    <option>$1.45M – $1.75M</option>
+                    <option>$1.75M – $2.2M+</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="dh-form-row-2">
+                <div class="dh-form-field">
+                  <label for="hl-m-name">Full Name</label>
+                  <input id="hl-m-name" type="text" placeholder="Your full name" required>
+                </div>
+                <div class="dh-form-field">
+                  <label for="hl-m-phone">Phone Number</label>
+                  <input id="hl-m-phone" type="tel" placeholder="04XX XXX XXX" required>
+                </div>
+              </div>
+
+              <div class="dh-form-field">
+                <label for="hl-m-email">Email Address</label>
+                <input id="hl-m-email" type="email" placeholder="you@example.com" required>
+              </div>
+
+              <button type="submit" class="btn-makaan" style="width: 100%; margin-top: 6px;">Send Matched Packages &rarr;</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-main">
+      <div class="footer-main-grid">
+        <div><img src="logo-white.png" alt="JS Construction Sydney" class="footer-logo-img"><p style="font-size:14px;color:#9ca3af;line-height:1.7;max-width:340px;">Bespoke architectural homes, knockdown rebuilds, and multi-generational dual living residences crafted across Sydney.</p><p style="font-size:13px;color:#6b7280;margin-top:12px;">ABN: 36 649 889 350</p></div>
+        <div><h3 class="footer-heading">INFORMATION</h3><div class="footer-info-cols"><a href="home-design.html">Home Design</a><a href="display-home.html">Display Homes</a><a href="house-and-granny-flat.html">House &amp; Granny Flat</a><a href="inclusions.html">Inclusions</a><a href="home-and-land.html">Home &amp; Land</a><a href="build-process.html">Build Process</a><a href="portfolio.html">Portfolio</a><a href="blog.html">Blogs</a><a href="contact.html">Contact Us</a></div></div>
+        <div><h3 class="footer-heading">CONTACT US</h3><div class="footer-contact-details"><div><a href="tel:0472699200" style="color:#fff;font-weight:700;font-size:16px;">0472 699 200</a></div><div><a href="mailto:admin@jsconstructionsydney.com">admin@jsconstructionsydney.com</a></div><div><strong>Head Office</strong>G.05, 25-29 Berry Street,<br>North Sydney NSW 2060</div><div><strong>Box Hill Display</strong>44 Noah St HomeWorld,<br>Box Hill NSW 2765</div></div></div>
+      </div>
+      <div class="footer-bottom-bar"><div>&copy; 2026 JS Construction Sydney. All rights reserved. Master Builders Association Member.</div><div class="ainex-colophon"><span>DESIGNED &amp; DEVELOPED BY</span><span class="ainex-badge">AINEX</span></div></div>
+    </div>
+  </footer>
+
+  <script src="packages-data.js?v=7.0"></script>
+  <script src="script.js?v=7.0"></script>
+  <script src="packages.js?v=7.0"></script>
+</body>
+
+</html>

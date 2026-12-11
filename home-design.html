@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Designs — Compare Plans &amp; Floorplans | JS Construction Sydney</title>
+  <meta name="description"
+    content="Filter, compare side-by-side, switch facade elevations and floorplan sizes across JS Construction Sydney's Single Storey, Double Storey, Corner, and Dual Living home designs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=7.3">
+</head>
+
+<body>
+  <!-- Centered Two-Row Desktop Header -->
+  <header class="desktop-header">
+    <div class="container-main desktop-header-inner">
+      <a href="index.html"><img src="logo-white.png" alt="JS Construction Sydney" class="header-logo-img"></a>
+      <nav class="desktop-nav">
+        <a href="home-design.html" class="active">Home Design</a>
+        <a href="display-home.html">Display Homes</a>
+        <a href="house-and-granny-flat.html">House &amp; Granny Flat</a>
+        <a href="home-and-land.html">Home &amp; Land</a>
+        <a href="inclusions.html">Inclusions</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="build-process.html">Build Process</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="blog.html">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="mobile-header">
+    <a href="index.html"><img src="logo-white.png" alt="JS Construction Sydney" style="height: 36px;"></a>
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="mobile-drawer-overlay" id="mobile-drawer-overlay"></div>
+  <aside class="mobile-drawer" id="mobile-drawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;"><img src="logo.png" alt="JS Construction Sydney" style="height:34px;"><button type="button" id="mobile-drawer-close" style="width:36px;height:36px;border-radius:6px;border:1px solid #ddd;background:#f5f2eb;font-size:20px;cursor:pointer;">&times;</button></div>
+    <div class="mobile-drawer-links"><a href="home-design.html">Home Design</a><a href="display-home.html">Display Homes</a><a href="house-and-granny-flat.html">House &amp; Granny Flat</a><a href="home-and-land.html">Home &amp; Land</a><a href="inclusions.html">Inclusions</a><a href="portfolio.html">Portfolio</a><a href="build-process.html">Build Process</a><a href="contact.html">Contact Us</a><a href="blog.html">Blog</a></div>
+  </aside>
+
+  <main>
+    <!-- Full-Bleed Architectural Explorer Hero (Makaan-Inspired Clean Flow) -->
+    <section class="hd-explorer-hero">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2000&q=85" alt="Architectural Luxury Home Designs Sydney" class="hd-explorer-bg">
+      <div class="hd-explorer-scrim" aria-hidden="true"></div>
+      <div class="hd-explorer-glow" aria-hidden="true"></div>
+
+      <div class="container-main hd-explorer-inner">
+        <div class="hd-explorer-content">
+          <p class="hd-explorer-eyebrow">The JS Collection</p>
+          <h1 class="hd-explorer-title">Home Design</h1>
+          <p class="hd-explorer-lead">Curated floor plans with flexible facades, family-first layouts, and refined street presence for modern Sydney living.</p>
+
+          <div class="hd-hero-pills" role="group" aria-label="Quick filter by home style">
+            <a href="home-design.html#floor-plans" class="hd-hero-pill active" data-hero-filter="all">All Designs</a>
+            <a href="home-design.html?houseType=Single+Storey#floor-plans" class="hd-hero-pill" data-hero-type="Single Storey">Single Storey</a>
+            <a href="home-design.html?houseType=Double+Storey#floor-plans" class="hd-hero-pill" data-hero-type="Double Storey">Double Storey</a>
+            <a href="home-design.html?houseType=Corner+Design#floor-plans" class="hd-hero-pill" data-hero-type="Corner Design">Corner Design</a>
+            <a href="home-design.html?houseType=House+with+Granny#floor-plans" class="hd-hero-pill" data-hero-type="House with Granny">House with Granny</a>
+            <a href="home-design.html?facades=multiple#floor-plans" class="hd-hero-pill" data-hero-facades="multiple">Flexible Facades</a>
+          </div>
+        </div>
+
+        <a href="#floor-plans" class="hd-hero-scroll-cue" aria-label="Scroll to Floor Plans">
+          <span>Explore Floor Plans</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- Functional "Find Your Fit" Filter Panel & Results (#floor-plans) -->
+    <section id="floor-plans" class="hd-floorplans-section">
+      <div class="hd-floorplans-wash" aria-hidden="true"></div>
+      <div class="container-main" style="position: relative; z-index: 2;">
+        <div class="hd-section-intro">
+          <div>
+            <p class="hd-section-eyebrow">Explore Floor Plans</p>
+            <h2 class="hd-section-heading">Find Your Fit</h2>
+          </div>
+          <p class="hd-section-note">Filter by home type, frontage, rooms, budget, and total squares — then compare up to three designs side-by-side.</p>
+        </div>
+
+        <div class="fit-filter-panel">
+          <div class="fit-filter-head">
+            <div style="display: flex; align-items: center; gap: 12px;">
+              <span class="fit-head-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="6" x2="20" y2="6"/><line x1="7" y1="12" x2="17" y2="12"/><line x1="10" y1="18" x2="14" y2="18"/></svg>
+              </span>
+              <div>
+                <span style="font-size: 11px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--primary-deep); display: block;">Interactive Plan Finder</span>
+                <strong style="font-size: 18px; font-weight: 700; color: #16181f;">Refine by Lifestyle &amp; Block</strong>
+              </div>
+            </div>
+            <button type="button" id="fit-reset-btn" class="btn-makaan btn-makaan-dark" style="padding: 9px 18px; font-size: 12.5px;">Reset Filters</button>
+          </div>
+
+          <!-- 5 Filter Selects -->
+          <div class="fit-selects-grid">
+            <div class="fit-field">
+              <label for="f-house-type">Home Type</label>
+              <select id="f-house-type" class="fit-select">
+                <option value="all">All types</option>
+                <option value="Single Storey">Single Storey</option>
+                <option value="Double Storey">Double Storey</option>
+                <option value="Corner Design">Corner Design</option>
+                <option value="House with Granny">House with Granny</option>
+              </select>
+            </div>
+
+            <div class="fit-field">
+              <label for="f-frontage">Frontage (Max Width)</label>
+              <select id="f-frontage" class="fit-select">
+                <option value="all">All widths</option>
+                <option value="12.5">Up to 12.5m</option>
+                <option value="15">Up to 15m</option>
+                <option value="16">Up to 16m</option>
+                <option value="26">Up to 26m+ Acreage</option>
+              </select>
+            </div>
+
+            <div class="fit-field">
+              <label for="f-beds">Bedrooms</label>
+              <select id="f-beds" class="fit-select">
+                <option value="all">Any</option>
+                <option value="4">4+ Bed</option>
+                <option value="5">5+ Bed</option>
+                <option value="6">6+ Bed</option>
+              </select>
+            </div>
+
+            <div class="fit-field">
+              <label for="f-baths">Bathrooms</label>
+              <select id="f-baths" class="fit-select">
+                <option value="all">Any</option>
+                <option value="2">2+ Bath</option>
+                <option value="3">3+ Bath</option>
+                <option value="4">4+ Bath</option>
+                <option value="5">5 Bath</option>
+              </select>
+            </div>
+
+            <div class="fit-field">
+              <label for="f-facades">Facades</label>
+              <select id="f-facades" class="fit-select">
+                <option value="all">All facades</option>
+                <option value="multiple">Multiple options (3+)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- 2 Dual-Handle Range Sliders (Price Range & Total Squares) -->
+          <div class="fit-ranges-grid">
+            <div>
+              <div class="range-box-head">
+                <span>Price Range (AUD)</span>
+                <strong id="price-range-label">$650,000 – $1,450,000</strong>
+              </div>
+              <div class="dual-slider-wrap">
+                <div class="dual-slider-track">
+                  <div class="dual-slider-fill" id="price-slider-fill"></div>
+                </div>
+                <input type="range" id="price-min" class="dual-range-input" min="650000" max="1450000" step="25000" value="650000" aria-label="Minimum Price">
+                <input type="range" id="price-max" class="dual-range-input" min="650000" max="1450000" step="25000" value="1450000" aria-label="Maximum Price">
+              </div>
+            </div>
+
+            <div>
+              <div class="range-box-head">
+                <span>Total Squares (sq)</span>
+                <strong id="sq-range-label">25 sq – 48 sq</strong>
+              </div>
+              <div class="dual-slider-wrap">
+                <div class="dual-slider-track">
+                  <div class="dual-slider-fill" id="sq-slider-fill"></div>
+                </div>
+                <input type="range" id="sq-min" class="dual-range-input" min="25" max="48" step="1" value="25" aria-label="Minimum Squares">
+                <input type="range" id="sq-max" class="dual-range-input" min="25" max="48" step="1" value="48" aria-label="Maximum Squares">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Active Filter Chips + Sort + Result Count -->
+        <div class="active-filters-bar" id="plan-results">
+          <div class="active-chips-list" id="active-chips-wrap"></div>
+
+          <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
+            <span id="results-count-text" style="font-size: 14px; font-weight: 700; color: #2b2b2b;">Showing 6 designs</span>
+            <select id="f-sort" class="fit-select" style="width: auto; height: 38px; min-width: 175px;" aria-label="Sort designs">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="sq-desc">Size: Largest First</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Dynamic Home Designs Grid -->
+        <div class="catalog-cards-grid" id="catalog-results-grid">
+          <!-- Rendered dynamically by catalog.js -->
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Sticky Bottom Comparison Dock -->
+  <div class="compare-dock" id="compare-dock" role="region" aria-label="Design comparison tray">
+    <div style="font-size: 12px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--primary);">
+      Compare (<span id="compare-count">0</span>/3)
+    </div>
+    <div class="compare-dock-thumbs" id="compare-dock-thumbs"></div>
+    <div style="display: flex; gap: 8px; margin-left: auto;">
+      <button type="button" id="compare-open-btn" class="btn-makaan" style="padding: 9px 18px; font-size: 12.5px;">Compare Now</button>
+      <button type="button" id="compare-clear-btn" class="room3d-btn" style="padding: 8px 14px; font-size: 12px;">Clear</button>
+    </div>
+  </div>
+
+  <!-- Side-by-Side Comparison Modal ("Find your favourite." + "Show differences only") -->
+  <dialog class="compare-modal" id="compare-modal" aria-describedby="comparison-description">
+    <div class="compare-modal-head">
+      <div>
+        <span style="font-size: 11px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--primary-deep);">Side-By-Side Comparison</span>
+        <h2 style="font-size: 24px; font-weight: 800; color: #141414;">Find your favourite.</h2>
+        <p id="comparison-description" style="font-size: 13px; color: #6b7280;">Compare dimensions, prices, rooms, and architectural specialities across your shortlisted homes.</p>
+      </div>
+      <div style="display: flex; align-items: center; gap: 18px; flex-wrap: wrap;">
+        <label class="compare-diff-toggle">
+          <input type="checkbox" id="compare-diff-only">
+          <span>Show differences only</span>
+        </label>
+        <button type="button" id="compare-close-btn" class="btn-makaan btn-makaan-dark" style="padding: 9px 18px; font-size: 12.5px;">Keep browsing designs</button>
+      </div>
+    </div>
+    <div class="compare-table-wrap" id="compare-table-container">
+      <!-- Populated dynamically by catalog.js -->
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container-main">
+      <div class="footer-main-grid">
+        <div><img src="logo-white.png" alt="JS Construction Sydney" class="footer-logo-img"><p style="font-size:14px;color:#9ca3af;line-height:1.7;max-width:340px;">Bespoke architectural homes, knockdown rebuilds, and multi-generational dual living residences crafted across Sydney.</p><p style="font-size:13px;color:#6b7280;margin-top:12px;">ABN: 36 649 889 350</p></div>
+        <div><h3 class="footer-heading">INFORMATION</h3><div class="footer-info-cols"><a href="home-design.html">Home Design</a><a href="display-home.html">Display Homes</a><a href="house-and-granny-flat.html">House &amp; Granny Flat</a><a href="inclusions.html">Inclusions</a><a href="home-and-land.html">Home &amp; Land</a><a href="build-process.html">Build Process</a><a href="portfolio.html">Portfolio</a><a href="blog.html">Blogs</a><a href="contact.html">Contact Us</a></div></div>
+        <div><h3 class="footer-heading">CONTACT US</h3><div class="footer-contact-details"><div><a href="tel:0472699200" style="color:#fff;font-weight:700;font-size:16px;">0472 699 200</a></div><div><a href="mailto:admin@jsconstructionsydney.com">admin@jsconstructionsydney.com</a></div><div><strong>Head Office</strong>G.05, 25-29 Berry Street,<br>North Sydney NSW 2060</div><div><strong>Box Hill Display</strong>44 Noah St HomeWorld,<br>Box Hill NSW 2765</div></div></div>
+      </div>
+      <div class="footer-bottom-bar"><div>&copy; 2026 JS Construction Sydney. All rights reserved. Master Builders Association Member.</div><div class="ainex-colophon"><span>DESIGNED &amp; DEVELOPED BY</span><span class="ainex-badge">AINEX</span></div></div>
+    </div>
+  </footer>
+
+  <script src="designs-data.js"></script>
+  <script src="script.js?v=6.4"></script>
+  <script src="catalog.js?v=6.4"></script>
+</body>
+
+</html>

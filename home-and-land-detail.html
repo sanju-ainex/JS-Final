@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home &amp; Land Package Details | JS Construction Sydney</title>
+  <meta name="description"
+    content="Detailed fixed-price Sydney Home &amp; Land package breakdown: land component, build component, turnkey inclusions, estate proximity, and instant lot hold.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=7.3">
+</head>
+
+<body>
+  <!-- Single-Row Translucent Bronze-Glass Desktop Header -->
+  <header class="desktop-header solid-glass">
+    <div class="container-main desktop-header-inner">
+      <a href="index.html"><img src="logo-white.png" alt="JS Construction Sydney" class="header-logo-img"></a>
+      <nav class="desktop-nav">
+        <a href="home-design.html">Home Design</a>
+        <a href="display-home.html">Display Homes</a>
+        <a href="house-and-granny-flat.html">House &amp; Granny Flat</a>
+        <a href="home-and-land.html" class="active">Home &amp; Land</a>
+        <a href="inclusions.html">Inclusions</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="build-process.html">Build Process</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="blog.html">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="mobile-header">
+    <a href="index.html"><img src="logo-white.png" alt="JS Construction Sydney" style="height: 36px;"></a>
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="mobile-drawer-overlay" id="mobile-drawer-overlay"></div>
+  <aside class="mobile-drawer" id="mobile-drawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;"><img src="logo.png" alt="JS Construction Sydney" style="height:34px;"><button type="button" id="mobile-drawer-close" style="width:36px;height:36px;border-radius:6px;border:1px solid #ddd;background:#f5f2eb;font-size:20px;cursor:pointer;">&times;</button></div>
+    <div class="mobile-drawer-links"><a href="home-design.html">Home Design</a><a href="display-home.html">Display Homes</a><a href="house-and-granny-flat.html">House &amp; Granny Flat</a><a href="home-and-land.html">Home &amp; Land</a><a href="inclusions.html">Inclusions</a><a href="portfolio.html">Portfolio</a><a href="build-process.html">Build Process</a><a href="contact.html">Contact Us</a><a href="blog.html">Blog</a></div>
+  </aside>
+
+  <main>
+    <!-- 1. Top Package Breadcrumb & Title Header -->
+    <section class="hld-top-band">
+      <div class="container-main">
+        <div class="hld-top-row">
+          <div>
+            <div class="hld-crumb">
+              <a href="index.html">Home</a>
+              <span>/</span>
+              <a href="home-and-land.html">Home &amp; Land</a>
+              <span>/</span>
+              <strong id="hld-crumb-suburb">Box Hill NSW 2765</strong>
+            </div>
+            <h1 class="hld-title" id="hld-title">Lot 118 The Gables + The Mosman 42</h1>
+            <p class="hld-sub" id="hld-estate-line">The Gables Masterplanned Estate · Hills District · Double Storey</p>
+          </div>
+          <a href="home-and-land.html" class="dh-map-jump-btn">&larr; All Packages</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Main Package Gallery + Sticky Dark Turnkey Pricing & Lot Hold Card -->
+    <section class="hld-main-section">
+      <div class="container-main">
+        <div class="hld-layout">
+
+          <!-- Left Column: Gallery, Land Profile, Turnkey Inclusions, Floorplan Link & Estate Map -->
+          <div class="hld-left-col">
+            <!-- Interactive 4-Photo Gallery -->
+            <div class="hld-gallery-card">
+              <div class="hld-main-stage">
+                <img id="hld-main-img" src="" alt="Package residence photograph">
+                <div class="dh-photo-overlay-top">
+                  <span class="hl-status-pill is-live" id="hld-status-pill"><span class="dh-live-dot"></span>Registered Now</span>
+                  <span class="pf-ed-pill" id="hld-edition-pill">Atelier Edition</span>
+                </div>
+                <button type="button" id="hld-prev" class="dh-photo-arrow prev" aria-label="Previous image">&#8249;</button>
+                <button type="button" id="hld-next" class="dh-photo-arrow next" aria-label="Next image">&#8250;</button>
+                <div class="dh-photo-caption-bar">
+                  <span id="hld-caption">Architectural Street Elevation</span>
+                  <span class="dh-zoom-hint" id="hld-photo-count">1 / 4 Photos</span>
+                </div>
+              </div>
+              <div class="hld-thumbs" id="hld-thumbs"></div>
+            </div>
+
+            <!-- Package Overview & Land Profile -->
+            <div class="hld-panel">
+              <span class="dh-kicker">Land &amp; Residence Profile</span>
+              <h2>Package Overview</h2>
+              <p class="hld-summary" id="hld-summary"></p>
+
+              <div class="hld-land-grid" id="hld-land-grid">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+
+            <!-- Turnkey Inclusions Checklist -->
+            <div class="hld-panel">
+              <div class="hld-panel-head">
+                <div>
+                  <span class="dh-kicker">Fixed Turnkey Specification</span>
+                  <h2>What's Included In This Package</h2>
+                </div>
+                <a href="inclusions.html" class="inc-compare-link">Compare All 3 Editions &rarr;</a>
+              </div>
+              <ul class="hld-inclusions-grid" id="hld-inclusions-list">
+                <!-- Populated dynamically -->
+              </ul>
+            </div>
+
+            <!-- Paired Home Design Spotlight -->
+            <div class="hld-design-bridge">
+              <div>
+                <span class="dh-kicker" style="color: var(--primary);">Paired Floorplan &amp; 3D Views</span>
+                <h3 id="hld-bridge-title">Inspect The Mosman 42 Floorplans</h3>
+                <p>Explore ground &amp; upper room dimensions, switch architectural facades, and rotate interactive 3D views for this exact home design.</p>
+              </div>
+              <a id="hld-design-link" href="home-design-detail.html?id=mosman-42" class="btn-makaan">View Floorplans &amp; 3D &rarr;</a>
+            </div>
+
+            <!-- Estate Location & Nearby Amenities -->
+            <div class="hld-panel">
+              <span class="dh-kicker">Location &amp; Connectivity</span>
+              <h2>Estate Location &amp; Nearby Highlights</h2>
+              <div class="hld-nearby-grid" id="hld-nearby-grid"></div>
+              <div class="hld-map-wrap">
+                <iframe
+                  id="hld-map-iframe"
+                  title="Home and Land Estate Location Map"
+                  src=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Sticky Sidebar: Price Breakdown + Hold This Lot Form -->
+          <aside class="hld-sidebar">
+            <div class="hld-price-card">
+              <small class="hld-price-kicker">Fixed Turnkey Package Price</small>
+              <div class="hld-price-big" id="hld-price">$1,695,000</div>
+              <p class="hld-stamp-note" id="hld-stamp-note"></p>
+
+              <div class="hld-split-boxes">
+                <div>
+                  <span>Land Component</span>
+                  <strong id="hld-land-price">$920,000</strong>
+                </div>
+                <div>
+                  <span>Fixed Build Component</span>
+                  <strong id="hld-build-price">$775,000</strong>
+                </div>
+              </div>
+
+              <div class="hld-side-specs" id="hld-side-specs"></div>
+
+              <div class="hld-hold-divider">Reserve Or Request Full Lot Dossier</div>
+
+              <form data-makaan-form data-msg="Lot enquiry received! Our Sydney land advisor will send the contract of sale, floorplan, and site plan shortly." class="dh-booking-form">
+                <div class="dh-form-field">
+                  <label for="hld-f-name">Full Name</label>
+                  <input id="hld-f-name" type="text" placeholder="Your full name" required>
+                </div>
+                <div class="dh-form-field">
+                  <label for="hld-f-phone">Phone Number</label>
+                  <input id="hld-f-phone" type="tel" placeholder="04XX XXX XXX" required>
+                </div>
+                <div class="dh-form-field">
+                  <label for="hld-f-email">Email Address</label>
+                  <input id="hld-f-email" type="email" placeholder="you@example.com" required>
+                </div>
+                <div class="dh-form-field">
+                  <label for="hld-f-intent">Next Step</label>
+                  <select id="hld-f-intent">
+                    <option>Send Full Package PDF &amp; Site Plan</option>
+                    <option>Book On-Site Lot &amp; Display Inspection</option>
+                    <option>Request 48-Hour Courtesy Lot Hold</option>
+                  </select>
+                </div>
+                <button type="submit" class="btn-makaan" style="width: 100%; margin-top: 4px;">Enquire About This Lot &rarr;</button>
+              </form>
+
+              <div class="bld-side-phone">
+                <span>Direct Land Desk:</span>
+                <a href="tel:0472699200">0472 699 200</a>
+              </div>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Similar Sydney Packages Strip -->
+    <section class="bld-related-section">
+      <div class="container-main">
+        <div class="dh-section-head" style="margin-bottom: 30px;">
+          <div>
+            <p class="dh-kicker">Explore More Releases</p>
+            <h2 class="dh-heading">Similar Home &amp; Land Packages</h2>
+          </div>
+          <a href="home-and-land.html" class="btn-makaan btn-makaan-dark">View All Packages &rarr;</a>
+        </div>
+        <div class="hl-packages-grid" id="hld-related-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-main">
+      <div class="footer-main-grid">
+        <div><img src="logo-white.png" alt="JS Construction Sydney" class="footer-logo-img"><p style="font-size:14px;color:#9ca3af;line-height:1.7;max-width:340px;">Bespoke architectural homes, knockdown rebuilds, and multi-generational dual living residences crafted across Sydney.</p><p style="font-size:13px;color:#6b7280;margin-top:12px;">ABN: 36 649 889 350</p></div>
+        <div><h3 class="footer-heading">INFORMATION</h3><div class="footer-info-cols"><a href="home-design.html">Home Design</a><a href="display-home.html">Display Homes</a><a href="house-and-granny-flat.html">House &amp; Granny Flat</a><a href="inclusions.html">Inclusions</a><a href="home-and-land.html">Home &amp; Land</a><a href="build-process.html">Build Process</a><a href="portfolio.html">Portfolio</a><a href="blog.html">Blogs</a><a href="contact.html">Contact Us</a></div></div>
+        <div><h3 class="footer-heading">CONTACT US</h3><div class="footer-contact-details"><div><a href="tel:0472699200" style="color:#fff;font-weight:700;font-size:16px;">0472 699 200</a></div><div><a href="mailto:admin@jsconstructionsydney.com">admin@jsconstructionsydney.com</a></div><div><strong>Head Office</strong>G.05, 25-29 Berry Street,<br>North Sydney NSW 2060</div><div><strong>Box Hill Display</strong>44 Noah St HomeWorld,<br>Box Hill NSW 2765</div></div></div>
+      </div>
+      <div class="footer-bottom-bar"><div>&copy; 2026 JS Construction Sydney. All rights reserved. Master Builders Association Member.</div><div class="ainex-colophon"><span>DESIGNED &amp; DEVELOPED BY</span><span class="ainex-badge">AINEX</span></div></div>
+    </div>
+  </footer>
+
+  <script src="packages-data.js?v=7.0"></script>
+  <script src="script.js?v=7.0"></script>
+  <script src="package-detail.js?v=7.0"></script>
+</body>
+
+</html>

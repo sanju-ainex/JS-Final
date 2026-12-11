@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — North Sydney Studio &amp; Display Concierge | JS Construction Sydney</title>
+  <meta name="description"
+    content="Contact JS Construction Sydney. Speak directly with our North Sydney custom home builders, schedule a display visit, or discuss your Sydney block.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=7.3">
+</head>
+
+<body>
+  <!-- Single-Row Translucent Bronze-Glass Desktop Header -->
+  <header class="desktop-header">
+    <div class="container-main desktop-header-inner">
+      <a href="index.html"><img src="logo-white.png" alt="JS Construction Sydney" class="header-logo-img"></a>
+      <nav class="desktop-nav">
+        <a href="home-design.html">Home Design</a>
+        <a href="display-home.html">Display Homes</a>
+        <a href="house-and-granny-flat.html">House &amp; Granny Flat</a>
+        <a href="home-and-land.html">Home &amp; Land</a>
+        <a href="inclusions.html">Inclusions</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="build-process.html">Build Process</a>
+        <a href="contact.html" class="active">Contact Us</a>
+        <a href="blog.html">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="mobile-header">
+    <a href="index.html"><img src="logo-white.png" alt="JS Construction Sydney" style="height: 36px;"></a>
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="mobile-drawer-overlay" id="mobile-drawer-overlay"></div>
+  <aside class="mobile-drawer" id="mobile-drawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;"><img src="logo.png" alt="JS Construction Sydney" style="height:34px;"><button type="button" id="mobile-drawer-close" style="width:36px;height:36px;border-radius:6px;border:1px solid #ddd;background:#f5f2eb;font-size:20px;cursor:pointer;">&times;</button></div>
+    <div class="mobile-drawer-links"><a href="home-design.html">Home Design</a><a href="display-home.html">Display Homes</a><a href="house-and-granny-flat.html">House &amp; Granny Flat</a><a href="home-and-land.html">Home &amp; Land</a><a href="inclusions.html">Inclusions</a><a href="portfolio.html">Portfolio</a><a href="build-process.html">Build Process</a><a href="contact.html">Contact Us</a><a href="blog.html">Blog</a></div>
+  </aside>
+
+  <main>
+    <!-- 1. Compact Architectural Banner -->
+    <section class="ct-banner">
+      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85" alt="JS Construction Sydney Architectural Studio" class="ct-banner-bg">
+      <div class="ct-banner-scrim" aria-hidden="true"></div>
+      <div class="container-main ct-banner-inner">
+        <div class="hg-breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <strong>Contact Us</strong>
+        </div>
+        <h1 class="ct-title">Let's Talk <em>About Your Home</em></h1>
+        <p class="ct-sub">Direct access to our North Sydney design &amp; construction advisors — clear answers within one business day.</p>
+      </div>
+    </section>
+
+    <!-- 2. Simplified Split Contact Hub (Form + Studio Concierge & Live Map) -->
+    <section class="ct-hub-section">
+      <div class="dh-top-wash" aria-hidden="true"></div>
+      <div class="container-main" style="position: relative; z-index: 2;">
+        <div class="ct-hub-grid">
+
+          <!-- Left: Effortless 1-Minute Enquiry Card -->
+          <div class="ct-form-card">
+            <div class="ct-form-head">
+              <span class="dh-kicker">Direct Enquiry</span>
+              <h2>Send Us A Message</h2>
+              <p>Choose your topic and leave your details — no lengthy questionnaires.</p>
+            </div>
+
+            <form id="ct-enquiry-form" data-makaan-form data-msg="Thank you! Your message has been received by JS Construction Sydney. We will be in touch within 24 hours." class="ct-form">
+              <div class="ct-topic-block">
+                <label class="ct-label">How can we help?</label>
+                <input type="hidden" id="ct-topic-input" value="Custom Home Build">
+                <div class="ct-topic-pills" id="ct-topic-pills" role="radiogroup" aria-label="Select enquiry topic">
+                  <button type="button" class="ct-topic-pill active" data-topic="Custom Home Build">Custom Home</button>
+                  <button type="button" class="ct-topic-pill" data-topic="Knockdown Rebuild">Knockdown Rebuild</button>
+                  <button type="button" class="ct-topic-pill" data-topic="House & Granny Flat">House &amp; Granny</button>
+                  <button type="button" class="ct-topic-pill" data-topic="Display Home Visit">Display Visit</button>
+                  <button type="button" class="ct-topic-pill" data-topic="Inclusions & Pricing">Inclusions</button>
+                </div>
+              </div>
+
+              <div class="ct-row-2">
+                <div class="ct-field">
+                  <label for="c-name" class="ct-label">Full Name *</label>
+                  <input type="text" id="c-name" required placeholder="Your full name">
+                </div>
+                <div class="ct-field">
+                  <label for="c-phone" class="ct-label">Phone Number *</label>
+                  <input type="tel" id="c-phone" required placeholder="04XX XXX XXX">
+                </div>
+              </div>
+
+              <div class="ct-row-2">
+                <div class="ct-field">
+                  <label for="c-email" class="ct-label">Email Address *</label>
+                  <input type="email" id="c-email" required placeholder="you@example.com">
+                </div>
+                <div class="ct-field">
+                  <label for="c-suburb" class="ct-label">Suburb (Optional)</label>
+                  <input type="text" id="c-suburb" placeholder="e.g. Mosman, Box Hill, Kellyville">
+                </div>
+              </div>
+
+              <div class="ct-field">
+                <label for="c-msg" class="ct-label">Message</label>
+                <textarea id="c-msg" rows="4" placeholder="Share a quick note about your block, preferred floorplan, or best time to call..."></textarea>
+              </div>
+
+              <div class="ct-submit-row">
+                <button type="submit" class="btn-makaan" style="min-width: 210px;">Send Enquiry &rarr;</button>
+                <span class="ct-reassure">Direct response from North Sydney · Zero spam</span>
+              </div>
+            </form>
+          </div>
+
+          <!-- Right: Dark Obsidian Concierge Card + Switchable Map -->
+          <aside class="ct-info-card">
+            <div class="ct-direct-block">
+              <small>Speak Directly With Us</small>
+              <a href="tel:0472699200" class="ct-phone-link">0472 699 200</a>
+              <a href="mailto:admin@jsconstructionsydney.com" class="ct-email-link">admin@jsconstructionsydney.com</a>
+            </div>
+
+            <div class="ct-locations">
+              <div class="ct-loc-item">
+                <span>Head Office &amp; Studio</span>
+                <strong>G.05, 25-29 Berry Street, North Sydney NSW 2060</strong>
+                <small>Mon – Fri · 9:00am – 5:00pm (Sat by Appointment)</small>
+              </div>
+              <div class="ct-loc-item">
+                <span>Box Hill Display Home</span>
+                <strong>44 Noah Street, HomeWorld Box Hill NSW 2765</strong>
+                <small>Open 7 Days · 10:00am – 5:00pm</small>
+              </div>
+            </div>
+
+            <!-- Compact Live Location Map Switcher -->
+            <div class="ct-map-box">
+              <div class="ct-map-tabs" id="ct-map-tabs">
+                <button type="button" class="ct-map-tab active" data-map-q="25-29 Berry Street, North Sydney NSW 2060">North Sydney Studio</button>
+                <button type="button" class="ct-map-tab" data-map-q="44 Noah Street, Box Hill NSW 2765">Box Hill Display</button>
+              </div>
+              <iframe
+                id="ct-map-iframe"
+                title="JS Construction Sydney Location Map"
+                src="https://maps.google.com/maps?q=25-29%20Berry%20Street%2C%20North%20Sydney%20NSW%202060&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+
+            <div class="ct-trust-foot">
+              <span>ABN: 36 649 889 350</span>
+              <span>MBA NSW Member</span>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-main">
+      <div class="footer-main-grid">
+        <div><img src="logo-white.png" alt="JS Construction Sydney" class="footer-logo-img"><p style="font-size:14px;color:#9ca3af;line-height:1.7;max-width:340px;">Bespoke architectural homes, knockdown rebuilds, and multi-generational dual living residences crafted across Sydney.</p><p style="font-size:13px;color:#6b7280;margin-top:12px;">ABN: 36 649 889 350</p></div>
+        <div><h3 class="footer-heading">INFORMATION</h3><div class="footer-info-cols"><a href="home-design.html">Home Design</a><a href="display-home.html">Display Homes</a><a href="house-and-granny-flat.html">House &amp; Granny Flat</a><a href="inclusions.html">Inclusions</a><a href="home-and-land.html">Home &amp; Land</a><a href="build-process.html">Build Process</a><a href="portfolio.html">Portfolio</a><a href="blog.html">Blogs</a><a href="contact.html">Contact Us</a></div></div>
+        <div><h3 class="footer-heading">CONTACT US</h3><div class="footer-contact-details"><div><a href="tel:0472699200" style="color:#fff;font-weight:700;font-size:16px;">0472 699 200</a></div><div><a href="mailto:admin@jsconstructionsydney.com">admin@jsconstructionsydney.com</a></div><div><strong>Head Office</strong>G.05, 25-29 Berry Street,<br>North Sydney NSW 2060</div><div><strong>Box Hill Display</strong>44 Noah St HomeWorld,<br>Box Hill NSW 2765</div></div></div>
+      </div>
+      <div class="footer-bottom-bar"><div>&copy; 2026 JS Construction Sydney. All rights reserved. Master Builders Association Member.</div><div class="ainex-colophon"><span>DESIGNED &amp; DEVELOPED BY</span><span class="ainex-badge">AINEX</span></div></div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=6.7"></script>
+  <script>
+    (function () {
+      const pills = Array.from(document.querySelectorAll('.ct-topic-pill'));
+      const hidden = document.getElementById('ct-topic-input');
+      pills.forEach(btn => {
+        btn.addEventListener('click', () => {
+          pills.forEach(b => b.classList.toggle('active', b === btn));
+          if (hidden) hidden.value = btn.getAttribute('data-topic') || '';
+        });
+      });
+
+      const mapTabs = Array.from(document.querySelectorAll('.ct-map-tab'));
+      const mapFrame = document.getElementById('ct-map-iframe');
+      mapTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          mapTabs.forEach(t => t.classList.toggle('active', t === tab));
+          const q = encodeURIComponent(tab.getAttribute('data-map-q') || '');
+          if (mapFrame && q) {
+            mapFrame.src = `https://maps.google.com/maps?q=${q}&t=&z=15&ie=UTF8&iwloc=&output=embed`;
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+
+</html>

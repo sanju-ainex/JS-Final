@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Display Homes Sydney — Visit In Person | JS Construction Sydney</title>
+  <meta name="description"
+    content="Walk through JS Construction Sydney's architectural display homes across Box Hill, Leppington, Marsden Park, and our North Sydney Selections Studio. Open 7 Days.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=7.3">
+</head>
+
+<body>
+  <!-- Single-Row Translucent Bronze-Glass Desktop Header -->
+  <header class="desktop-header">
+    <div class="container-main desktop-header-inner">
+      <a href="index.html"><img src="logo-white.png" alt="JS Construction Sydney" class="header-logo-img"></a>
+      <nav class="desktop-nav">
+        <a href="home-design.html">Home Design</a>
+        <a href="display-home.html" class="active">Display Homes</a>
+        <a href="house-and-granny-flat.html">House &amp; Granny Flat</a>
+        <a href="home-and-land.html">Home &amp; Land</a>
+        <a href="inclusions.html">Inclusions</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="build-process.html">Build Process</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="blog.html">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="mobile-header">
+    <a href="index.html"><img src="logo-white.png" alt="JS Construction Sydney" style="height: 36px;"></a>
+    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="mobile-drawer-overlay" id="mobile-drawer-overlay"></div>
+  <aside class="mobile-drawer" id="mobile-drawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;"><img src="logo.png" alt="JS Construction Sydney" style="height:34px;"><button type="button" id="mobile-drawer-close" style="width:36px;height:36px;border-radius:6px;border:1px solid #ddd;background:#f5f2eb;font-size:20px;cursor:pointer;">&times;</button></div>
+    <div class="mobile-drawer-links"><a href="home-design.html">Home Design</a><a href="display-home.html">Display Homes</a><a href="house-and-granny-flat.html">House &amp; Granny Flat</a><a href="home-and-land.html">Home &amp; Land</a><a href="inclusions.html">Inclusions</a><a href="portfolio.html">Portfolio</a><a href="build-process.html">Build Process</a><a href="contact.html">Contact Us</a><a href="blog.html">Blog</a></div>
+  </aside>
+
+  <main>
+    <!-- 1. Full-Bleed Architectural Hero with Concierge Snapshot -->
+    <section class="dh-hero">
+      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85" alt="JS Construction Sydney Architectural Display Residence" class="dh-hero-bg">
+      <div class="dh-hero-scrim" aria-hidden="true"></div>
+      <div class="dh-hero-glow" aria-hidden="true"></div>
+
+      <div class="container-main dh-hero-inner">
+        <div class="dh-hero-left">
+          <p class="dh-eyebrow">Walk Through Our Craft</p>
+          <h1 class="dh-title">Sydney <em>Display Homes</em></h1>
+          <p class="dh-lead">Step inside finished JS Construction residences across Sydney. Experience our ceiling volumes, natural stone joinery, acoustic comfort, and seamless indoor-outdoor flow in person.</p>
+          <div class="dh-hero-actions">
+            <a href="#display-showcase" class="btn-makaan">Explore Display Homes &darr;</a>
+            <a href="#precinct-map" class="dh-ghost-btn">Interactive Map</a>
+            <a href="#private-tour" class="dh-ghost-btn">Book Private Walkthrough</a>
+          </div>
+        </div>
+
+        <aside class="dh-concierge-card" aria-label="Display Home Visiting Hours">
+          <div class="dh-concierge-status">
+            <span class="dh-live-dot" aria-hidden="true"></span>
+            <span>Open 7 Days Across Sydney</span>
+          </div>
+          <div class="dh-concierge-metrics">
+            <div>
+              <strong>04</strong>
+              <span>NSW Destinations</span>
+            </div>
+            <div>
+              <strong>10–5</strong>
+              <span>Daily Viewing Hours</span>
+            </div>
+            <div>
+              <strong>1:1</strong>
+              <span>Director Walkthroughs</span>
+            </div>
+          </div>
+          <div class="dh-concierge-foot">
+            <span>Direct Concierge Desk</span>
+            <a href="tel:0472699200">0472 699 200 &rarr;</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. Editorial Showcase Listing with Precinct Tabs & Inline Photo Galleries -->
+    <section id="display-showcase" class="dh-showcase-section">
+      <div class="dh-top-wash" aria-hidden="true"></div>
+      <div class="container-main" style="position: relative; z-index: 2;">
+        <div class="dh-section-head">
+          <div>
+            <p class="dh-kicker">Visit In Person</p>
+            <h2 class="dh-heading">Featured Display Residences</h2>
+          </div>
+          <div class="dh-precinct-tabs" role="tablist" aria-label="Filter display homes by precinct">
+            <button type="button" class="dh-tab active" data-precinct="all">All Locations (4)</button>
+            <button type="button" class="dh-tab" data-precinct="hills">Hills District</button>
+            <button type="button" class="dh-tab" data-precinct="southwest">South West</button>
+            <button type="button" class="dh-tab" data-precinct="northwest">North West</button>
+            <button type="button" class="dh-tab" data-precinct="northshore">North Shore</button>
+          </div>
+        </div>
+
+        <div class="dh-spotlight-stack" id="dh-spotlight-list">
+          <!-- Populated dynamically by display-homes.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Interactive Sydney Precinct Map & Location Inspector -->
+    <section id="precinct-map" class="dh-map-section">
+      <div class="container-main">
+        <div class="dh-map-head">
+          <div>
+            <p class="dh-kicker" style="color: var(--primary);">Sydney Precinct Explorer</p>
+            <h2 class="dh-heading" style="color: #ffffff;">Interactive Display Map</h2>
+          </div>
+          <p class="dh-map-sub">Select any Sydney precinct below to pinpoint directions, parking notes, and the residence currently on display.</p>
+        </div>
+
+        <div class="dh-map-grid">
+          <div class="dh-map-frame-wrap">
+            <iframe
+              id="dh-google-map"
+              title="JS Construction Sydney Display Home Location Map"
+              src="https://maps.google.com/maps?q=44%20Noah%20Street%2C%20Box%20Hill%20NSW%202765&t=&z=14&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <div class="dh-map-float-bar" id="dh-map-float-bar">
+              <div>
+                <small id="dh-map-badge">Hills District · Open Today 10am–5pm</small>
+                <strong id="dh-map-title">HomeWorld Box Hill — The Horizon 45</strong>
+                <span id="dh-map-addr">44 Noah Street, Box Hill NSW 2765</span>
+              </div>
+              <a id="dh-map-directions" href="https://www.google.com/maps/search/?api=1&query=44+Noah+Street,+Box+Hill+NSW+2765" target="_blank" rel="noopener" class="btn-makaan" style="padding: 11px 18px; font-size: 12.5px;">Directions &nearr;</a>
+            </div>
+          </div>
+
+          <div class="dh-map-list" id="dh-map-selector-list" role="listbox" aria-label="Select a display location on the map">
+            <!-- Populated dynamically by display-homes.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Walkthrough Companion Checklist + Private VIP Tour Booking -->
+    <section id="private-tour" class="dh-planner-section">
+      <div class="container-main">
+        <div class="dh-planner-grid">
+          <!-- Interactive Walkthrough Checklist -->
+          <div class="dh-checklist-panel">
+            <div class="dh-checklist-top">
+              <div>
+                <p class="dh-kicker">A Visit With Purpose</p>
+                <h2 class="dh-planner-title">Walkthrough Companion Checklist</h2>
+                <p class="dh-planner-copy">Look beyond interior styling and evaluate how each layout suits your daily family routine and block.</p>
+              </div>
+              <button type="button" id="dh-print-checklist" class="dh-print-btn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                <span>Print Checklist</span>
+              </button>
+            </div>
+
+            <div class="dh-progress-row">
+              <div class="dh-progress-track"><div class="dh-progress-fill" id="dh-check-progress"></div></div>
+              <span id="dh-check-counter">0 / 6 Ready</span>
+            </div>
+
+            <ul class="dh-checklist-items" id="dh-checklist-items">
+              <li>
+                <label class="dh-check-item">
+                  <input type="checkbox">
+                  <span class="dh-check-box" aria-hidden="true"></span>
+                  <span><strong>Confirm location &amp; viewing hours</strong> — reserve a 1-on-1 walkthrough if you want undisturbed design review time.</span>
+                </label>
+              </li>
+              <li>
+                <label class="dh-check-item">
+                  <input type="checkbox">
+                  <span class="dh-check-box" aria-hidden="true"></span>
+                  <span><strong>Bring your block survey or land contract</strong> — frontage width, slope, and north orientation help us match the ideal floorplan.</span>
+                </label>
+              </li>
+              <li>
+                <label class="dh-check-item">
+                  <input type="checkbox">
+                  <span class="dh-check-box" aria-hidden="true"></span>
+                  <span><strong>Test room proportions &amp; ceiling height</strong> — step through the kitchen-to-alfresco flow, butler's pantry, and living acoustics.</span>
+                </label>
+              </li>
+              <li>
+                <label class="dh-check-item">
+                  <input type="checkbox">
+                  <span class="dh-check-box" aria-hidden="true"></span>
+                  <span><strong>Inspect joinery &amp; structural craftsmanship</strong> — check stone edges, shadowline ceilings, cabinetry hardware, and stair framing.</span>
+                </label>
+              </li>
+              <li>
+                <label class="dh-check-item">
+                  <input type="checkbox">
+                  <span class="dh-check-box" aria-hidden="true"></span>
+                  <span><strong>Clarify standard inclusions vs. display upgrades</strong> — request our transparent line-by-line specification schedule.</span>
+                </label>
+              </li>
+              <li>
+                <label class="dh-check-item">
+                  <input type="checkbox">
+                  <span class="dh-check-box" aria-hidden="true"></span>
+                  <span><strong>Shortlist your top 2 home designs</strong> — compare floorplans, facade options, and fixed-price site allowances together.</span>
+                </label>
+              </li>
+            </ul>
+
+            <p class="dh-checklist-footnote">Note: Display homes showcase a curated mix of standard JS architectural inclusions and optional designer upgrades. Ask our consultant for the full package breakdown during your visit.</p>
+          </div>
+
+          <!-- Private VIP Walkthrough Form -->
+          <div class="dh-booking-card">
+            <span class="dh-kicker" style="color: var(--primary);">Private Concierge</span>
+            <h2 class="dh-booking-title">Book Your Walkthrough</h2>
+            <p class="dh-booking-copy">Meet directly with a JS Construction design advisor — bring your block details for an on-the-spot suitability review.</p>
+
+            <form data-makaan-form data-msg="Your private display home walkthrough request is confirmed! Our concierge team will call you shortly." class="dh-booking-form">
+              <div class="dh-form-field">
+                <label for="dh-book-location">Select Display Location</label>
+                <select id="dh-book-location" required>
+                  <option value="HomeWorld Box Hill — The Horizon 45">HomeWorld Box Hill — The Horizon 45</option>
+                  <option value="HomeWorld Leppington — The Family Dual 42">HomeWorld Leppington — The Family Dual 42</option>
+                  <option value="HomeWorld Marsden Park — The Bronte Corner 38">HomeWorld Marsden Park — The Bronte Corner 38</option>
+                  <option value="North Sydney Design Studio & Selections Pavilion">North Sydney Design Studio &amp; Selections Pavilion</option>
+                </select>
+              </div>
+
+              <div class="dh-form-row-2">
+                <div class="dh-form-field">
+                  <label for="dh-book-name">Full Name</label>
+                  <input id="dh-book-name" type="text" placeholder="Your full name" required>
+                </div>
+                <div class="dh-form-field">
+                  <label for="dh-book-phone">Phone Number</label>
+                  <input id="dh-book-phone" type="tel" placeholder="04XX XXX XXX" required>
+                </div>
+              </div>
+
+              <div class="dh-form-row-2">
+                <div class="dh-form-field">
+                  <label for="dh-book-email">Email Address</label>
+                  <input id="dh-book-email" type="email" placeholder="you@example.com" required>
+                </div>
+                <div class="dh-form-field">
+                  <label for="dh-book-time">Preferred Time</label>
+                  <select id="dh-book-time">
+                    <option>This Weekend · Morning (10am–1pm)</option>
+                    <option>This Weekend · Afternoon (1pm–5pm)</option>
+                    <option>Weekday · Morning (10am–1pm)</option>
+                    <option>Weekday · Afternoon (1pm–5pm)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="dh-form-field">
+                <label for="dh-book-notes">Land Suburb or Notes (Optional)</label>
+                <textarea id="dh-book-notes" rows="3" placeholder="e.g. Knockdown rebuild in Kellyville, 15m frontage, looking at double storey plans..."></textarea>
+              </div>
+
+              <button type="submit" class="btn-makaan" style="width: 100%; margin-top: 6px;">Confirm Private Walkthrough &rarr;</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Fullscreen Photo Lightbox Modal -->
+  <dialog class="dh-lightbox" id="dh-lightbox" aria-label="Display Home Photo Gallery">
+    <div class="dh-lightbox-bar">
+      <div>
+        <strong id="dh-lb-title" style="color: #fff; font-size: 16px;">Display Home</strong>
+        <span id="dh-lb-caption" style="color: #d1d5db; font-size: 13px; margin-left: 10px;">1 / 4</span>
+      </div>
+      <button type="button" id="dh-lb-close" class="dh-lb-close-btn" aria-label="Close gallery">&times;</button>
+    </div>
+    <div class="dh-lightbox-stage">
+      <button type="button" id="dh-lb-prev" class="dh-lb-nav prev" aria-label="Previous photo">&#8249;</button>
+      <img id="dh-lb-img" src="" alt="Display home full resolution view">
+      <button type="button" id="dh-lb-next" class="dh-lb-nav next" aria-label="Next photo">&#8250;</button>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container-main">
+      <div class="footer-main-grid">
+        <div><img src="logo-white.png" alt="JS Construction Sydney" class="footer-logo-img"><p style="font-size:14px;color:#9ca3af;line-height:1.7;max-width:340px;">Bespoke architectural homes, knockdown rebuilds, and multi-generational dual living residences crafted across Sydney.</p><p style="font-size:13px;color:#6b7280;margin-top:12px;">ABN: 36 649 889 350</p></div>
+        <div><h3 class="footer-heading">INFORMATION</h3><div class="footer-info-cols"><a href="home-design.html">Home Design</a><a href="display-home.html">Display Homes</a><a href="house-and-granny-flat.html">House &amp; Granny Flat</a><a href="inclusions.html">Inclusions</a><a href="home-and-land.html">Home &amp; Land</a><a href="build-process.html">Build Process</a><a href="portfolio.html">Portfolio</a><a href="blog.html">Blogs</a><a href="contact.html">Contact Us</a></div></div>
+        <div><h3 class="footer-heading">CONTACT US</h3><div class="footer-contact-details"><div><a href="tel:0472699200" style="color:#fff;font-weight:700;font-size:16px;">0472 699 200</a></div><div><a href="mailto:admin@jsconstructionsydney.com">admin@jsconstructionsydney.com</a></div><div><strong>Head Office</strong>G.05, 25-29 Berry Street,<br>North Sydney NSW 2060</div><div><strong>Box Hill Display</strong>44 Noah St HomeWorld,<br>Box Hill NSW 2765</div></div></div>
+      </div>
+      <div class="footer-bottom-bar"><div>&copy; 2026 JS Construction Sydney. All rights reserved. Master Builders Association Member.</div><div class="ainex-colophon"><span>DESIGNED &amp; DEVELOPED BY</span><span class="ainex-badge">AINEX</span></div></div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=6.4"></script>
+  <script src="display-homes.js?v=6.4"></script>
+</body>
+
+</html>
